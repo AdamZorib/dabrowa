@@ -512,7 +512,7 @@ Most nad Lipczynką stoi, ale tory rozebrano. [78](https://commons.wikimedia.org
 
 To jezioro jest na zdjęciu tytułowym. [77](https://commons.wikimedia.org/wiki/File:Jezioro_Glina_-_panoramio.jpg)
 
-**Kroniki okolicy** [Sąpolno](https://adamzorib.github.io/sapolno/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Żychce](https://adamzorib.github.io/zychce/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Polnica](https://adamzorib.github.io/polnica/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Sąpolno](https://adamzorib.github.io/sapolno/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Żychce](https://adamzorib.github.io/zychce/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Rudniki](https://adamzorib.github.io/rudniki/) · [Polnica](https://adamzorib.github.io/polnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Damerau na mapie z 1935 roku
 
