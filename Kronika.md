@@ -50,7 +50,7 @@ Wieś była prywatna. Należała do szlachty, potem do banku, a potem do dziedz
 
 ### Dwie wdowy
 
-W 1653 roku panią wsi była wdowa, Anna Garczyńska. Mieszkał tu młynarz i siedmiu [zagrodników](https://adamzorib.github.io/czarne/slownik.html#zagrodnik). [10](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) W 1741 roku właścicielem był Jakub Wąglikowski, a zaraz po nim Wojciech Prądzyński. [10](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Trzydzieści lat później pruscy urzędnicy zapisali tu Teresę Prądzyńską. Znowu wdowę. [11](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=44)
+W 1653 roku panią wsi była wdowa, Anna Garczyńska. Mieszkał tu młynarz i siedmiu [zagrodników](https://adamzorib.github.io/czarne/slownik.html#gbur). [10](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) W 1741 roku właścicielem był Jakub Wąglikowski, a zaraz po nim Wojciech Prądzyński. [10](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Trzydzieści lat później pruscy urzędnicy zapisali tu Teresę Prądzyńską. Znowu wdowę. [11](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=44)
 
 W 1773 roku Prądzyński wystawił jezuitom z Chojnic dokument na trzy tysiące złotych długu. [10](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Jeszcze w 1789 roku wieś należała do tej rodziny. Miała wtedy dwadzieścia [dymów](https://adamzorib.github.io/czarne/slownik.html#dym). [12](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=188)
 
