@@ -72,6 +72,12 @@ Płacić można było przez lata. [16](https://www.digitale-sammlungen.de/de/vie
 
 10 września 1840 roku w Królewcu składano hołd nowemu królowi, Fryderykowi Wilhelmowi IV. Na liście obecnych jest „Körner auf Damerau”. [17](https://www.digitale-sammlungen.de/de/view/bsb10014247?page=213) Był też posłem na sejm prowincji. [18](https://www.digitale-sammlungen.de/de/view/bsb10504559?page=1051) W swoich dobrach oskarżał ludzi w drobnych sprawach policyjnych. W 1857 roku sam poprosił, żeby go z tego zwolnić. [20](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=205)
 
+### Weź jedzenie ze sobą
+
+Wiosną 1860 roku zbierano pieniądze dla głodujących w powiecie. Gazeta w Gdańsku wydrukowała wtedy list z Człuchowa. Jego autor pisał, że pomocy potrzebują Kaszubi, mniej więcej jedna piąta mieszkańców. Podróżnych ostrzegano, żeby do Człuchowa nie jechali bez kosza z jedzeniem. [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67607843/page/n1)
+
+Autor listu złościł się na takie gadanie. Pisał, że dwory, także Damerau, jak co roku sprzedają dużo zboża odbiorcom z okolic Miastka. [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67607843/page/n1) Czy starczyło go dla głodnych na miejscu, nie wiemy.
+
 ### Czeladnik na pierwszej stronie
 
 15 maja 1868 roku urzędowa gazeta z Berlina zaczęła się od listy nagrodzonych. Są tam baron, radca i dyrektorzy. Na samym końcu stoi czeladnik młynarski z Damerau, Friedrich Gustav Lueder. Dostał medal za ratowanie życia. [21](https://www.digitale-sammlungen.de/de/view/bsb10486504?page=593) Kogo uratował i jak, gazeta nie napisała. W spisie z 1886 roku jest Lüder z medalem z marca 1868 roku. To najpewniej on. Był już młynarzem w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). [28](https://www.digitale-sammlungen.de/de/view/bsb11500167?page=648)
@@ -92,9 +98,15 @@ Pod koniec XIX wieku Damerau było podzielone na dwoje. Obok siebie leżały wie
 
 Bernhard Scheunemann przyszedł spod Słupska. [32](https://www.digitale-sammlungen.de/de/view/bsb10013369?page=671) Ożenił się z Valeską z domu Körner, a tak nazywał się poprzedni dziedzic Damerau. [31](https://www.digitale-sammlungen.de/de/view/bsb11594069?page=27) [20](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=205) Dwór przeszedł więc pewnie do niego przez ten ślub. W 1871 roku urodził się już tutaj Leo Scheunemann, syn dziedzica. [33](https://archive.org/details/kpbc.umk.pl.579_konitz_konigliches_1892_210164)
 
+Trzej synowie dziedzica zdali maturę w Chojnicach. Johannes w 1884 roku chciał zostać leśnikiem, ale dwa lata później był rolnikiem. Walter, urodzony w Dąbrowie 12 stycznia 1873 roku, wybrał w 1891 roku medycynę. Leo pół roku później wybrał wojsko. Ojciec nie dożył żadnej z tych matur. [84](https://archive.org/details/kpbc.umk.pl.572_konitz_konigliches_1884_210153/page/n47) [85](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n47) [86](https://archive.org/details/kpbc.umk.pl.578_konitz_konigliches_1891_001_217378/page/n37) [87](https://archive.org/details/kpbc.umk.pl.579_konitz_konigliches_1892_210164/page/n29)
+
 Dwór miał własną krochmalnię. [37](https://www.digitale-sammlungen.de/de/view/bsb11815715?page=374) W 1903 roku prowadziła go wdowa. Miała 785 hektarów, 44 konie, 138 sztuk bydła i 473 owce. [42](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up)
 
 Ludzie we dworze byli w większości przyjezdni. W 1871 roku mieszkało tam 158 osób, a na miejscu urodziło się tylko 45. [25](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Prawie cała wieś podawała język niemiecki. We dworze było inaczej. W 1905 roku 21 osób podało język kaszubski. Pięć lat później kaszubskiego nie podał nikt, za to 41 osób podało polski. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Czy to byli ci sami ludzie, tylko inaczej zapisani, nie wiemy. Ksiądz, który pisał hasło do słownika geograficznego, uznał całą parafię Przechlewo za niemiecką. Konstanty Kościński poprawił go w 1909 roku: wielu Kaszubów, pisał, „zaliczonych bywa do Niemców”. [11](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+### Masło z Dąbrowy
+
+W marcu 1878 roku w Elblągu urządzono wystawę masła i serów. Zwiedzający chodzili z nożykami i próbowali. Najwyższą ocenę dostała jedna spółdzielnia. Następną, „fein”, przyznano 21 razy. Gorszych ocen było ponad sto. „Fein” dostało świeże masło pana Kypke z Dąbrowy. [90](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81665496/page/n0) [91](https://www.digitale-sammlungen.de/de/view/bsb11363625?page=69) Kim był Kypke, nie wiemy. Może prowadził dwór za Scheunemannów.
 
 ### 112 uczniów
 
@@ -114,13 +126,27 @@ Po dwóch godzinach znalazła go żona. Dopiero po dwóch dniach odzyskał przyt
 
 Wiadomość z powiatu człuchowskiego w toruńskiej gazecie. Dwa kawałki, bo tekst przechodzi do drugiej szpalty. [30](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_155_152608)
 
+### Jezioro na zdjęciu
+
+Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 30 sierpnia był nad Gliną, którą widać na zdjęciu na górze tej strony, i nad sąsiednim jeziorem Lino. W Glinie było mnóstwo moczarki, która przywędrowała z Ameryki. W Linie kwitła brzeżyca, a na dnie, w płytkiej wodzie, siedział poryblin. Obie rośliny lubią bardzo czystą wodę. Nazajutrz profesor obejrzał jeziora na północ od Dąbrowy. [88](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102)
+
 ### Meteor
 
 7 kwietnia 1892 roku po niebie przeleciał jasny meteor. Widziano go w Berlinie i pod Pragą. Astronomowie zapisali też obserwatora z Damerau. Nazywał się Scheunemann. [35](https://www.digitale-sammlungen.de/de/view/bsb11554992?page=66) Powiatu nie podali, ale nazwisko wskazuje na tutejszy dwór.
 
+### Nagrody za konie
+
+10 czerwca 1897 roku w Człuchowie był pokaz zwierząt. Pogoda była piękna. Za młode klacze pod siodło dziedzic Scheunemann z Dąbrowy dostał 25 marek, a gospodarz Tiburski, też z Dąbrowy, 20 marek. Scheunemann miał jeszcze brązowy medal za ogiera i kilka dyplomów, także za bydło. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507/page/n1)
+
 ### Kolej
 
 W 1898 roku w Berlinie zastanawiano się nad nową linią. W uzasadnieniu napisano, że okolica „ciężko cierpi z braku toru”. Dąbrowę oceniono tam na 600 mieszkańców. [38](https://www.digitale-sammlungen.de/de/view/bsb11853464?page=135) Trzy lata wcześniej spis naliczył 474. [36](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
+
+Pierwszy plan prowadził tory z [Polnicy](https://adamzorib.github.io/polnica/) przez Płaszczycę do Dąbrowy. Popierał go starosta Kersten. 11 sierpnia 1899 roku przyjechała komisja z Berlina i Gdańska. Obejrzała miejsca, gdzie tory miały przejść przez Brdę, a potem w sali hotelu Knutha w Przechlewie słuchała życzeń. Tam zgodzono się, że trasa przez Dąbrowę odpada. Zaproponowano inną, ze stacją w Przechlewie. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8)
+
+![Trasa przez Dąbrowę odpada](assets/kolej-1899.webp)
+
+Gazeta z Grudziądza pisze, że zrezygnowano z trasy Polnica–Płaszczyca–Dąbrowa. Sierpień 1899 roku. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8)
 
 Tory poprowadzono potem łukiem, na południe i na zachód od wsi. Na zachodzie przecinały Lipczynkę mostem. [47](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) Ostatni pociąg osobowy przejechał tędy w 1991 roku. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045)
 
@@ -143,6 +169,20 @@ Pięć dni później zginął w Chojnicach gimnazjalista Ernst Winter. Ludzie o
 Zapis rozprawy w Chojnicach. „Wozem?”, pyta sędzia. „Jechaliśmy saniami”. [40](https://www.digitale-sammlungen.de/de/view/bsb12070606?page=780)
 
 W czerwcu tego roku tłum napadł na [sklep żydowskiego kupca w Konarzynach](https://adamzorib.github.io/konarzyny/#sklep). Wśród pięciu oskarżonych był robotnik z Dąbrowy, Leo Trappe. Czterech skazano. Jego uniewinniono. [41](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954)
+
+### Mowa w Gdańsku
+
+W grudniu 1906 roku Scheunemann z Dąbrowy mówił w Gdańsku, na obradach izby rolniczej, o „kwestii robotniczej”. Gazeta nie podała, co powiedział. O drugim mówcy zapisała, że „nie wniósł nowych myśli”. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592521/page/n0)
+
+### Stopione monety
+
+Na Wielkanoc 1912 roku w domach przy dworze wybuchł pożar. Ktoś pewnie nieostrożnie obszedł się z węglami z pieca chlebowego. Spłonęły trzy domy i obory. Sześć rodzin zostało bez dachu. Dzieci wyniesiono w ostatniej chwili. Zginęły trzy sztuki bydła i trzy świnie. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_084_166569/page/n5)
+
+![Zła Wielkanoc](assets/pozar-1912.webp)
+
+Wiadomość o pożarze trzech domów przy dworze w Dąbrowie. Gazeta z Torunia, kwiecień 1912 roku. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_084_166569/page/n5)
+
+Kilku rodzinom spaliły się oszczędności. Banknoty przepadły. Monety znaleziono potem stopione. Budynki były ubezpieczone, rzeczy ludzi nie. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_084_166569/page/n5)
 
 ### Punktualnie o 11.45
 
@@ -169,6 +209,12 @@ Majątek miał ponad 760 hektarów. Należał do Hansa Scheunemanna. Miał on te
 4 grudnia 1922 roku pojechał na polowanie na zające koło Płaszczycy. Chorował na żołądek, więc nie strzelał. Siedział z żoną z tyłu wozu i żartował z myśliwych. O czwartej było po wszystkim. Leśniczy z Suszki wrócił jeszcze z psem i postrzelonym zającem. Naładowaną strzelbę położył na wozie. Kiedy podniósł koc, wypaliła. [48](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
 Scheunemanna położono w Płaszczycy na stole do bilardu. Leżał tam dwie godziny. Po lekarza pojechano za granicę państwa, do Chojnic. Potem trzeba było odśnieżyć drogę do stacji w [Sąpolnie](https://adamzorib.github.io/sapolno/). Na stół operacyjny w Słupsku ranny trafił po dwudziestu godzinach. Zmarł 8 grudnia. [48](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
+
+16 grudnia pisała o tym gazeta w Bydgoszczy. Strzelba leżała na wozie obok Scheunemanna, a strzał przeszedł przez futro. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74333993/page/n2) O kocu i leśniczym nie wspomniała.
+
+![Śmierć po polowaniu](assets/scheunemann-1922.webp)
+
+Bydgoska gazeta o śmierci Scheunemanna z Dąbrowy. Grudzień 1922 roku. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74333993/page/n2)
 
 Majątkiem zajęła się wdowa, Maria. Grała na pianinie Chopina. [48](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
@@ -332,15 +378,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **28 VII 1871** — W Damerau rodzi się Leo Scheunemann, syn dziedzica. [33](https://archive.org/details/kpbc.umk.pl.579_konitz_konigliches_1892_210164)
 
+**III 1878** — Masło z Damerau na wystawie w Elblągu. [90](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81665496/page/n0)
+
 **1887** — 112 uczniów i jeden nauczyciel. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
 
 **lato 1887** — Napad na gospodarza Selkego. [30](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_155_152608)
 
 **7 IV 1892** — Meteor nad Damerau. [35](https://www.digitale-sammlungen.de/de/view/bsb11554992?page=66)
 
+**10 VI 1897** — Nagrody za konie w Człuchowie. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507/page/n1)
+
 **27 VII 1899** — Grad jak kurze jaja. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_178_259423)
 
+**11 VIII 1899** — Trasa kolei przez Dąbrowę odpada. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8)
+
 **6 III 1900** — Wesele Berthy Lewinski. [40](https://www.digitale-sammlungen.de/de/view/bsb12070606?page=780)
+
+**IV 1912** — Pożar trzech domów przy dworze. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_084_166569/page/n5)
 
 **20 VII 1912** — Wojsko kupuje konie. [45](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_071_166556)
 
@@ -431,6 +485,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Bernhard i Valeska Scheunemannowie** — właściciele majątku najpóźniej od 1871 roku
 
 **Leo Scheunemann** — urodzony w Damerau w 1871 roku
+
+**Kypke** — robił masło nagrodzone w Elblągu w 1878 roku
 
 **August Radtke** — nauczyciel, 1887 rok
 
@@ -804,6 +860,45 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 83. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n5) · DE  
    Volkssturm powiatu Schlochau: Paul Wollschläger, ur. 4 XII 1911, Damerau, I 1945. — Odczyt ze skanu · XII 2026
+
+84. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1884](https://archive.org/details/kpbc.umk.pl.572_konitz_konigliches_1884_210153/page/n47) · DE  
+   S. 48: maturzyści, Wielkanoc 1884. — Odczyt ze skanu · XII 2026
+
+85. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1886](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n47) · DE  
+   S. 53: spis dawnych maturzystów z zawodami, stan na 1886 rok. — Odczyt ze skanu · XII 2026
+
+86. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1891](https://archive.org/details/kpbc.umk.pl.578_konitz_konigliches_1891_001_217378/page/n37) · DE  
+   S. 38: maturzyści, jesień 1890 i Wielkanoc 1891. — Odczyt ze skanu · XII 2026
+
+87. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1892](https://archive.org/details/kpbc.umk.pl.579_konitz_konigliches_1892_210164/page/n29) · DE  
+   S. 30: maturzyści, jesień 1891 i Wielkanoc 1892. — Odczyt ze skanu · XII 2026
+
+88. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102) · DE  
+   S. 90: 30 i 31 VIII 1887: jeziora Glino, Lino i Schelinken na północ od Damerau. — Odczyt ze skanu · XII 2026
+
+89. [Danziger Dampfboot, nr 126, 1 VI 1860](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67607843/page/n1) · DE  
+   List z Człuchowa z 27 maja: zbiórki dla głodujących Kaszubów, przestrogi dla podróżnych; dwory, w tym Damerau, sprzedają jak co roku dużo zboża odbiorcom z Miastka. — Odczyt ze skanu · XII 2026
+
+90. [Danziger Zeitung, nr 10836, 4 III 1878](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81665496/page/n0) · DE  
+   Wystawa mleczarska w Elblągu: masło pana Kypke z Damerau koło Przechlewa dostało ocenę „fein”; takich ocen było 21, najwyższą dostał jeden wystawca. — Odczyt ze skanu · XII 2026
+
+91. [Land- und forstwirthschaftliche Zeitung (Królewiec), nr 11, marzec 1878](https://www.digitale-sammlungen.de/de/view/bsb11363625?page=69) · DE  
+   S. 69, wyrok sędziów wystawy mleczarskiej w Elblągu: Kypke-Damerau koło Przechlewa wśród wyróżnionych za świeże masło. — Odczyt ze skanu · XII 2026
+
+92. [Der Gesellige (Grudziądz), nr 135, 12 VI 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507/page/n1) · DE  
+   Pokaz zwierząt w Człuchowie w czwartek 10 czerwca: nagrody za konie dla dziedzica Scheunemanna (25 marek) i gospodarza Tiburskiego (20 marek) z Damerau. — Odczyt ze skanu · XII 2026
+
+93. [Der Gesellige (Grudziądz), nr 190, 15 VIII 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) · DE  
+   Przechlewo, 12 sierpnia: komisja ministerialna ogląda przejścia przez Brdę; trasa Polnica–Płaszczyca–Damerau odpada, zostaje trasa przez Przechlewo. — Odczyt ze skanu · XII 2026
+
+94. [Thorner Zeitung, nr 287, 8 XII 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592521/page/n0) · DE  
+   Obrady zachodniopruskiej Izby Rolniczej w Gdańsku 6 grudnia: wykład Scheunemanna z Damerau o kwestii robotniczej. — Odczyt ze skanu · XII 2026
+
+95. [Die Presse (Toruń), nr 84, 11 IV 1912, drugi arkusz](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_084_166569/page/n5) · DE  
+   Człuchów, 8 kwietnia: w Wielkanoc spłonęły trzy domy na dworze Damerau, sześć rodzin bez dachu. — Odczyt ze skanu · XII 2026
+
+96. [Deutsche Rundschau in Polen (Bydgoszcz), 16 XII 1922](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74333993/page/n2) · DE  
+   Człuchów, 12 grudnia: tragiczna śmierć Scheunemanna z Damerau po polowaniu w Płaszczycy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
