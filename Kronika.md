@@ -206,6 +206,8 @@ Gerard Wojciechowski, młody szewc z Konarzyn, zbierał w 1939 roku dla polsk
 
 Jak wieś przeżyła wojnę i kto z niej uciekł, nie wiemy. Nie znaleźliśmy żadnego świadka. Przechlewo zajęła 28 lutego 1945 roku [radziecka 70. Armia](https://adamzorib.github.io/przechlewo/#wojna). Dąbrowa leży trzy kilometry dalej, ale na liście zajętych miejscowości jej nie ma. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
+Jest jeden ślad. Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Rolnik Paul Wollschläger z Damerau miał 33 lata. Służył w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Ostatni raz wiedziano o nim w styczniu 1945 roku, w samej Dąbrowie. [83](https://archive.org/details/vc-vermiss/page/n5)
+
 ## 1945–1989 · Pegeer, sołtys i siedmioro pierwszoklasistów
 
 Po wojnie były tu właściwie dwie wsie: gospodarze i pegeer. Miały nawet osobne organizacje partyjne. Świetlicę zbudowały razem. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3589)
@@ -799,6 +801,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 82. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich miejscowości z portalu. — Sprawdzono ze źródłem · XII 2026
+
+83. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n5) · DE  
+   Volkssturm powiatu Schlochau: Paul Wollschläger, ur. 4 XII 1911, Damerau, I 1945. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
