@@ -428,6 +428,14 @@ Po dwudziestu latach dach przeciekał, a sufit zjadał grzyb. [69](https://bibl
 
 W 2006 roku trwał remont pałacu, a gazeta nazwała go najcenniejszym zabytkiem wsi. Miał nową właścicielkę. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631) Kiedy go zbudowano i jak dziś wygląda w środku, nie wiemy.
 
+### Kwiaty dla pani prezes
+
+Płaszczyca leży niedaleko Dąbrowy. To tam w 1922 roku ranny Scheunemann leżał na stole do bilardu. [48](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) Po wojnie wieś żyła z państwowego gospodarstwa. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81636) W 1970 roku pracowały w nim 82 osoby. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70647)
+
+W październiku 2006 roku gazeta rozmawiała z sołtysem Płaszczycy. Był nim od dziesięciu lat. Kiedyś dostał pismo, że PKS zawiesza autobus. „To poczekałem do Dnia Kobiet, kupiłem kwiaty”, opowiadał. Pojechał z życzeniami do pani prezes, „a przy okazji wyjaśniłem co i jak. No i autobus jeździ”. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81636)
+
+Po zamknięciu szkoły jej budynek miał iść na sprzedaż. Mieszkańcy poszli do wójta i powiedzieli, że nie mają się gdzie spotykać. Powstała tam świetlica. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81636)
+
 ### Metr brzozy
 
 W styczniu 2007 roku zbierano w Dąbrowie pieniądze dla Wielkiej Orkiestry. Na licytacji „największe wzięcie” miał „metr połupanej brzozy wprost do kominka”. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82036)
@@ -561,6 +569,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 2001** — Gazeta wymienia Dąbrowę wśród wsi, w których szkoły już zamknięto. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
 
 **IX 2006** — Wieniec z Dąbrowy na dożynkach gminy. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633)
+
+**X 2006** — Sołtys Płaszczycy opowiada, jak obronił autobus. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81636)
 
 **I 2007** — Orkiestra i metr brzozy. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82036)
 
@@ -1120,6 +1130,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 125. [Thorner Zeitung, 9 V 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599260/page/n1) · DE  
    Wynik spółdzielni, która sprzedawała bydło z powiatów Człuchów i Chojnice, za 1906 rok. — Odczyt ze skanu · XII 2026
+
+126. [„Dziennik Człuchowski”, 6 X 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81636) · PL  
+   S. 8: „Nie boimy się zmian”, reportaż z Płaszczycy. — Tekst rozpoznany maszynowo · XII 2026
+
+127. [„Głos Koszaliński”, nr 337 (5730), 4 XII 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70647) · PL  
+   S. 5: gospodarstwo państwowe w Płaszczycy. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
