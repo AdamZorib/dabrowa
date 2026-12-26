@@ -178,7 +178,7 @@ Sekretarzem związku był w 1896 roku Scheunemann z Dąbrowy. We wrześniu zw
 
 Jesienią 1897 roku rolnicy z powiatów Człuchów i Chojnice chcieli razem sprzedawać tuczone zwierzęta. W Wejherowie taka spółdzielnia już działała. Jej członkowie dostawali średnio cztery marki więcej za cetnar, czyli pięćdziesiąt kilogramów, niż wcześniej od handlarzy. Przygotowanie statutu, czyli przepisów spółdzielni, powierzono dwóm osobom. Jedną był Scheunemann z Dąbrowy. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_256_264783/page/n4)
 
-24 listopada w Człuchowie założono spółdzielnię. Od razu przystąpiło do niej 48 osób. Scheunemann wszedł do zarządu. Zwierzęta miano ładować na stacjach w Człuchowie, Chojnicach i Czarnem. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_278_264819/page/n2) W 1906 roku spółdzielnia obu powiatów [sprzedała prawie pięć tysięcy świń](https://adamzorib.github.io/czluchow/#bydlo1907).
+24 listopada w Człuchowie założono spółdzielnię. Od razu przystąpiło do niej 48 osób. Scheunemann wszedł do zarządu. Zwierzęta miano ładować na stacjach w Człuchowie, Chojnicach i Czarnem. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_278_264819/page/n2) W 1906 roku spółdzielnia obu powiatów [sprzedała prawie pięć tysięcy świń](https://adamzorib.github.io/czluchow/#bydlo1907). [125](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599260/page/n1)
 
 W 1904 roku Hans Scheunemann z Dąbrowy stanął też na czele spółdzielni, która sprzedawała mleko z dużych majątków. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HQV35GS7NGMRBU3TCQM74XBNJHW2JJUA?issuepage=23) Pisze o niej [kronika Przechlewa](https://adamzorib.github.io/przechlewo/#mleczarnia1891).
 
@@ -1117,6 +1117,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 124. [„Die Presse”, Toruń, nr 304, 30 XII 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_304_164293/page/n5) · DE  
    Skutki wichury w prowincji: szalała w nocy z pierwszego na drugi dzień świąt — Odczyt ze skanu · XII 2026
+
+125. [Thorner Zeitung, 9 V 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599260/page/n1) · DE  
+   Wynik spółdzielni, która sprzedawała bydło z powiatów Człuchów i Chojnice, za 1906 rok. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
