@@ -382,9 +382,19 @@ Eugenia Kozowska, przewodnicząca koła gospodyń, martwiła się o nową świe
 
 Gazeta była partyjna i wypytywała też o politykę. W rozmowach z członkami partii padły dwa życzenia. Żeby lepiej było. I żeby świat bez wojen został. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3589)
 
+### Drugie miejsce w gminie
+
+W kwietniu 1986 roku gazeta podała wyniki konkursu „Sołectwo – Mistrz Gospodarności” za 1985 rok. Dąbrowa była w swojej grupie druga w gminie Przechlewo, za [Nową Wsią](https://adamzorib.github.io/nowa-wies/), a przed Lisewem. Zakład Rolny w Dąbrowie, czyli pegeer, dostał tytuł „najestetyczniejszego zakładu w gminie”. Konkurs ogłosiła Gminna Rada Narodowa, więc chwaliła tu sama władza. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3597)
+
 ## Od 1989 · Wieniec, którego nie miał kto upleść
 
 Wieś zmalała, a koło gospodyń przestało działać. Została świetlica. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
+
+### Szkoły już nie ma
+
+W marcu 1986 roku w Dąbrowie była jeszcze szkoła. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3589) W styczniu 2001 roku już jej nie było. Wiemy o tym ze sporu o [szkołę w Nowej Wsi](https://adamzorib.github.io/nowa-wies/#szkola2001), w której gmina chciała zostawić tylko najmłodsze klasy. Na zebraniu zastępca wójta mówił, że tam, gdzie szkoły zamknięto, nikt nie narzeka. „Proszę pojechać do Szczytna, Płaszczycy, Dąbrowy i zaproponować otworzenie nowej szkoły”, powiedział. „Nikt się nie zgodzi”. Rodzice z Nowej Wsi zebrali 280 podpisów w obronie swojej szkoły. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) Co o zamknięciu swojej szkoły sądzili ludzie z Dąbrowy, gazeta nie napisała.
+
+W 2007 roku o szkołach gminy ukazała się książka Mścisława Wikaryjczaka. Gazeta wymieniła przy niej Dąbrowę wśród wsi, z których szkoły zniknęły na trwałe. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) Dzieci dojeżdżały stąd do Przechlewa. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82060)
 
 ### Wieniec
 
@@ -406,9 +416,13 @@ W 2006 roku trwał remont pałacu, a gazeta nazwała go najcenniejszym zabytk
 
 W styczniu 2007 roku zbierano w Dąbrowie pieniądze dla Wielkiej Orkiestry. Na licytacji „największe wzięcie” miał „metr połupanej brzozy wprost do kominka”. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82036)
 
+### Ulewa na bieżni
+
+W czerwcu 2007 roku gazeta napisała o uczennicy z Dąbrowy. Trzeci raz z rzędu wygrała w Warszawie ogólnopolski finał „Czwartków Lekkoatletycznych” w biegu na 600 metrów. Tuż przed jej biegiem zaczęło „lać jak z cebra” i woda zalewała pierwszy tor. Uzyskała czas 1:43,23. W nagrodę trzeci raz miała pojechać do Paryża. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82060)
+
 ### Dziś
 
-W 2021 roku Dąbrowa miała 246 mieszkańców. [75](https://www.polskawliczbach.pl/wies_Dabrowa_Czluchowska) W 1925 było ich ponad dwa razy więcej. [56](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) Wieś jest sołectwem w gminie Przechlewo. [77](https://przechlewo.pl/strona/solectwa)
+W 2007 roku gmina dokończyła budowę wodociągu w Dąbrowie i Zdrójkach, razem trzy i pół kilometra rur. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82479) O wodociągu we wsi mówił już sołtys w 1985 roku. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3367) W 2021 roku Dąbrowa miała 246 mieszkańców. [75](https://www.polskawliczbach.pl/wies_Dabrowa_Czluchowska) W 1925 było ich ponad dwa razy więcej. [56](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) Wieś jest sołectwem w gminie Przechlewo. [77](https://przechlewo.pl/strona/solectwa)
 
 ### Czego nie wiemy
 
@@ -416,7 +430,7 @@ Nie wiemy dokładnie, gdzie leżało jezioro Dacha. Nie była to Glina, którą 
 
 Körner dostał dwór między 1827 a 1840 rokiem, a Scheunemann po 1857, najpewniej przed latem 1871 roku. Dokładnych dat nie znamy.
 
-Nie wiemy, co działo się tu w lutym 1945 roku, kiedy powstał i kiedy zniknął pegeer ani jak skończyła się historia szkoły.
+Nie wiemy, co działo się tu w lutym 1945 roku, kiedy powstał i kiedy zniknął pegeer ani w którym roku między 1986 a 2001 zamknięto szkołę.
 
 ## Kalendarium
 
@@ -518,13 +532,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 1986** — Dziennikarz w szkole. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3589)
 
+**2 IV 1986** — Gazeta podaje, że Dąbrowa była druga w konkursie gminy. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3597)
+
 **1986** — Otwarcie świetlicy. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
 
 **1991** — Ostatni pociąg osobowy. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045)
 
+**I 2001** — Gazeta wymienia Dąbrowę wśród wsi, w których szkoły już zamknięto. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
+
 **IX 2006** — Wieniec z Dąbrowy na dożynkach gminy. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633)
 
 **I 2007** — Orkiestra i metr brzozy. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82036)
+
+**VI 2007** — Gazeta pisze o trzecim zwycięstwie biegaczki z Dąbrowy. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82060)
 
 ## Liczby, nazwy, osoby
 
@@ -1050,6 +1070,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 115. [Berliner Tageblatt, 11 IV 1920, wydanie poranne](https://www.deutsche-digitale-bibliothek.de/newspaper/item/33PZ6UPGDNP5WVCTLICR7L5CP573KE72?issuepage=10) · DE  
    s. 10: nekrolog Pauline Lewinsky. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+116. [Głos Pomorza, 2 IV 1986, nr 77 (10506)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3597) · PL  
+   S. 8: wyniki konkursu gminy Przechlewo za 1985 rok. — Tekst rozpoznany maszynowo · XII 2026
+
+117. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 I 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) · PL  
+   S. 3: spór o szkołę w Nowej Wsi. Wzmianka o zamkniętej szkole w Dąbrowie. — Tekst rozpoznany maszynowo · XII 2026
+
+118. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 IV 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) · PL  
+   S. 12: książka Mścisława Wikaryjczaka „Z dziejów szkół”. — Tekst rozpoznany maszynowo · XII 2026
+
+119. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 29 VI 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82060) · PL  
+   S. 12: skąd dojeżdżają uczniowie do Przechlewa. S. 15: finał „Czwartków Lekkoatletycznych”. — Tekst rozpoznany maszynowo · XII 2026
+
+120. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 I 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82479) · PL  
+   S. 18: inwestycje gminy Przechlewo w 2007 roku. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
