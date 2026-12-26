@@ -390,6 +390,10 @@ W kwietniu 1986 roku gazeta podała wyniki konkursu „Sołectwo – Mistrz Go
 
 Wieś zmalała, a koło gospodyń przestało działać. Została świetlica. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
 
+### Ziemia razem z budynkami
+
+Po państwowym gospodarstwie w Dąbrowie zostały ziemia i budynki. Okoliczni rolnicy chcieli wydzierżawić samą ziemię, ale państwowa agencja się nie zgodziła. Według gazety całość wydzierżawiła duńska firma Poldanor. W kwietniu 2000 roku gazeta pisała, że firma chce postawić w Dąbrowie nowe chlewnie, a gmina Przechlewo stawia warunki. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59852) Racje obu stron opisuje [kronika Żychc](https://adamzorib.github.io/zychce/#ferma2001).
+
 ### Szkoły już nie ma
 
 W marcu 1986 roku w Dąbrowie była jeszcze szkoła. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3589) W styczniu 2001 roku już jej nie było. Wiemy o tym ze sporu o [szkołę w Nowej Wsi](https://adamzorib.github.io/nowa-wies/#szkola2001), w której gmina chciała zostawić tylko najmłodsze klasy. Na zebraniu zastępca wójta mówił, że tam, gdzie szkoły zamknięto, nikt nie narzeka. „Proszę pojechać do Szczytna, Płaszczycy, Dąbrowy i zaproponować otworzenie nowej szkoły”, powiedział. „Nikt się nie zgodzi”. Rodzice z Nowej Wsi zebrali 280 podpisów w obronie swojej szkoły. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) Co o zamknięciu swojej szkoły sądzili ludzie z Dąbrowy, gazeta nie napisała.
@@ -537,6 +541,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1986** — Otwarcie świetlicy. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
 
 **1991** — Ostatni pociąg osobowy. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045)
+
+**IV 2000** — Gazeta o sporze o nowe chlewnie. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59852)
 
 **I 2001** — Gazeta wymienia Dąbrowę wśród wsi, w których szkoły już zamknięto. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
 
@@ -1085,6 +1091,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 120. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 I 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82479) · PL  
    S. 18: inwestycje gminy Przechlewo w 2007 roku. — Tekst rozpoznany maszynowo · XII 2026
+
+121. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 IV 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59852) · PL  
+   S. 3: spór gmin z firmą Poldanor, dzierżawa ziemi po PGR w Dąbrowie i plan nowych chlewni. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
