@@ -398,13 +398,13 @@ Dwa tygodnie później ta sama gazeta pisała o gminnych dożynkach. „Mieszka
 
 Po dwudziestu latach dach przeciekał, a sufit zjadał grzyb. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631) Jesienią 2006 roku dach był już naprawiony. Ponad połowę pieniędzy dała Unia Europejska. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638)
 
-### Metr brzozy
-
-W styczniu 2007 roku zbierano w Dąbrowie pieniądze dla Wielkiej Orkiestry. Na licytacji „największe wzięcie” miał „metr połupanej brzozy wprost do kominka”. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82036)
-
 ### Pałac
 
 W 2006 roku trwał remont pałacu, a gazeta nazwała go najcenniejszym zabytkiem wsi. Miał nową właścicielkę. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631) Kiedy go zbudowano i jak dziś wygląda w środku, nie wiemy.
+
+### Metr brzozy
+
+W styczniu 2007 roku zbierano w Dąbrowie pieniądze dla Wielkiej Orkiestry. Na licytacji „największe wzięcie” miał „metr połupanej brzozy wprost do kominka”. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82036)
 
 ### Dziś
 
