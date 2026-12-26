@@ -180,6 +180,8 @@ Jesienią 1897 roku rolnicy z powiatów Człuchów i Chojnice chcieli razem s
 
 24 listopada w Człuchowie założono spółdzielnię. Od razu przystąpiło do niej 48 osób. Scheunemann wszedł do zarządu. Zwierzęta miano ładować na stacjach w Człuchowie, Chojnicach i Czarnem. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_278_264819/page/n2) W 1906 roku spółdzielnia obu powiatów [sprzedała prawie pięć tysięcy świń](https://adamzorib.github.io/czluchow/#bydlo1907).
 
+W 1904 roku Hans Scheunemann z Dąbrowy stanął też na czele spółdzielni, która sprzedawała mleko z dużych majątków. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HQV35GS7NGMRBU3TCQM74XBNJHW2JJUA?issuepage=23) Pisze o niej [kronika Przechlewa](https://adamzorib.github.io/przechlewo/#mleczarnia1891).
+
 ### Kolej
 
 W 1898 roku w Berlinie zastanawiano się nad nową linią. W uzasadnieniu napisano, że okolica „ciężko cierpi z braku toru”. Dąbrowę oceniono tam na 600 mieszkańców. [38](https://www.digitale-sammlungen.de/de/view/bsb11853464?page=135) Trzy lata wcześniej spis naliczył 474. [36](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
@@ -223,6 +225,16 @@ W październiku 1900 roku w gazecie było ogłoszenie. Wdowa E. Tonn z Dąbr
 Po polsku: młyn zbożowy i tartak. Ogłoszenie wdowy Tonn. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_233_260911/page/n6)
 
 Młyn i tartak były tu już w 1570 roku. [9](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n241/mode/1up) Czy stały w tym samym miejscu, nie wiemy. Nie wiemy też, kto kupił młyn od wdowy.
+
+### Płonące skrzydła
+
+W Boże Narodzenie 1902 roku, w nocy z pierwszego na drugi dzień świąt, przez Prusy Zachodnie przeszła wichura. [124](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_304_164293/page/n5) W Dąbrowie stał wiatrak pana Weilanda. Skrzydła były unieruchomione łańcuchem. Wiatr zerwał łańcuch i skrzydła zaczęły się kręcić. Żelazne części rozżarzyły się i podpaliły wiatrak. Wichura gnała płonące skrzydła. „Osobliwy widok”, napisała gazeta. [123](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_305_164294/page/n4)
+
+![Wiatrak pana Weilanda](assets/u_wiatrakopis1902.webp)
+
+Gazeta z Torunia pisze, jak wichura zerwała łańcuch i skrzydła podpaliły wiatrak w Dąbrowie. [123](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_305_164294/page/n4)
+
+Dnia gazeta nie podała. Najpewniej była to ta sama noc. Czy Weiland postawił nowy wiatrak, nie wiemy.
 
 ### Mowa w Gdańsku
 
@@ -495,6 +507,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **6 III 1900** — Wesele Berthy Lewinski. [40](https://www.digitale-sammlungen.de/de/view/bsb12070606?page=780)
 
 **X 1900** — Wdowa Tonn sprzedaje młyn i tartak. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_233_260911/page/n6)
+
+**XII 1902** — Wichura rozpędza wiatrak Weilanda. Młyn płonie. [123](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_305_164294/page/n4)
 
 **V 1909** — Hackbarthowie pozywają nieobecnych Stachów. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZGO42SDB4YRPVP2GUYTU5GQXUT65JDP7?issuepage=15)
 
@@ -1094,6 +1108,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 121. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 IV 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59852) · PL  
    S. 3: spór gmin z firmą Poldanor, dzierżawa ziemi po PGR w Dąbrowie i plan nowych chlewni. — Tekst rozpoznany maszynowo · XII 2026
+
+122. [Deutscher Reichsanzeiger, 29 VI 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HQV35GS7NGMRBU3TCQM74XBNJHW2JJUA?issuepage=23) · DE  
+   S. 23: wpis spółdzielni mleczarskiej dla Człuchowa, Przechlewa i Konarzyn, statut i zarząd. — Odczyt ze skanu · XII 2026
+
+123. [„Die Presse”, Toruń, nr 305, 31 XII 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_305_164294/page/n4) · DE  
+   Wiadomość z Elbląga z 29 grudnia, za gazetą „Elbinger Zeitung”: wiatrak Weilanda w Adl. Damrau, powiat człuchowski — Odczyt ze skanu · XII 2026
+
+124. [„Die Presse”, Toruń, nr 304, 30 XII 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_304_164293/page/n5) · DE  
+   Skutki wichury w prowincji: szalała w nocy z pierwszego na drugi dzień świąt — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
