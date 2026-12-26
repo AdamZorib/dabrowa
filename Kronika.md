@@ -134,9 +134,31 @@ Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy pow
 
 7 kwietnia 1892 roku po niebie przeleciał jasny meteor. Widziano go w Berlinie i pod Pragą. Astronomowie zapisali też obserwatora z Damerau. Nazywał się Scheunemann. [35](https://www.digitale-sammlungen.de/de/view/bsb11554992?page=66) Powiatu nie podali, ale nazwisko wskazuje na tutejszy dwór.
 
+### Krochmalnia rusza
+
+4 listopada 1893 roku w Dąbrowie zaczęła pracować nowa fabryka krochmalu. Postawił ją dziedzic Scheunemann. Tego roku ziemniaki dobrze obrodziły. Gazeta pisała, że fabryka może być dla okolicy dobrodziejstwem. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_263_246338/page/n4)
+
+![„Neuerbaute Stärkefabrik”](assets/u_krochmalnia1893.webp)
+
+Po polsku: nowo zbudowana fabryka krochmalu. Początek wiadomości mówi o pożarze w Przechlewie. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_263_246338/page/n4)
+
+### Daleko do kolei
+
+Okoliczni rolnicy mieli swój związek. Nazywał się od Dąbrowy. W lipcu 1896 roku gazeta wydrukowała sprawozdanie o rolnictwie w całych Prusach Zachodnich. Jest w nim skarga tego związku. Wiele miejscowości w okręgu związku leżało trzy do pięciu mil od kolei. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_164_257727/page/n0) Pruska mila miała około siedmiu i pół kilometra. Było to więc ponad dwadzieścia, a czasem ponad trzydzieści kilometrów. Które to miejscowości, nie podano.
+
+W takim położeniu, pisał związek, muszą przegrać nawet najzdolniejsi gospodarze. Prośbę o dopłatę do małej kolei odrzucono. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_164_257727/page/n0)
+
+Sekretarzem związku był w 1896 roku Scheunemann z Dąbrowy. We wrześniu związek szukał przez gazetę blacharza do [Przechlewa](https://adamzorib.github.io/przechlewo/). [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_229_257792/page/n3)
+
 ### Nagrody za konie
 
 10 czerwca 1897 roku w Człuchowie był pokaz zwierząt. Pogoda była piękna. Za młode klacze pod siodło dziedzic Scheunemann z Dąbrowy dostał 25 marek, a gospodarz Tiburski, też z Dąbrowy, 20 marek. Scheunemann miał jeszcze brązowy medal za ogiera i kilka dyplomów, także za bydło. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507/page/n1)
+
+### Wspólna sprzedaż
+
+Jesienią 1897 roku rolnicy z powiatów Człuchów i Chojnice chcieli razem sprzedawać tuczone zwierzęta. W Wejherowie taka spółdzielnia już działała. Jej członkowie dostawali średnio cztery marki więcej za cetnar, czyli pięćdziesiąt kilogramów, niż wcześniej od handlarzy. Przygotowanie statutu, czyli przepisów spółdzielni, powierzono dwóm osobom. Jedną był Scheunemann z Dąbrowy. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_256_264783/page/n4)
+
+24 listopada w Człuchowie założono spółdzielnię. Od razu przystąpiło do niej 48 osób. Scheunemann wszedł do zarządu. Zwierzęta miano ładować na stacjach w Człuchowie, Chojnicach i Czarnem. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_278_264819/page/n2) W 1906 roku spółdzielnia obu powiatów [sprzedała prawie pięć tysięcy świń](https://adamzorib.github.io/czluchow/#bydlo1907).
 
 ### Kolej
 
@@ -169,6 +191,18 @@ Pięć dni później zginął w Chojnicach gimnazjalista Ernst Winter. Ludzie o
 Zapis rozprawy w Chojnicach. „Wozem?”, pyta sędzia. „Jechaliśmy saniami”. [40](https://www.digitale-sammlungen.de/de/view/bsb12070606?page=780)
 
 W czerwcu tego roku tłum napadł na [sklep żydowskiego kupca w Konarzynach](https://adamzorib.github.io/konarzyny/#sklep). Wśród pięciu oskarżonych był robotnik z Dąbrowy, Leo Trappe. Czterech skazano. Jego uniewinniono. [41](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954)
+
+### Wdowa sprzedaje młyn
+
+Robert Tonn i jego żona Emilie byli właścicielami młyna. W czerwcu 1899 roku sąd w Człuchowie ogłosił, że przenieśli się do Dąbrowy. Przed ślubem, w 1894 roku, umówili się w Więcborku, że nie będą mieli wspólnego majątku. [104](https://archive.org/details/pbc.gda.pl.Nr_28_74323/page/n7)
+
+W październiku 1900 roku w gazecie było ogłoszenie. Wdowa E. Tonn z Dąbrowy sprzedawała młyn zbożowy z tartakiem i 65 mórg ziemi. Dodawała całe wyposażenie i zebrane plony. Młyn miał nowe urządzenia. Na początek chciała sześć do ośmiu tysięcy marek. Jako powód sprzedaży podała czyjąś śmierć. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_233_260911/page/n6) Wdowa to najpewniej Emilie, a zmarł jej mąż Robert.
+
+![„Mahl- und Schneidemühle”](assets/u_mlyntonn1900.webp)
+
+Po polsku: młyn zbożowy i tartak. Ogłoszenie wdowy Tonn. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_233_260911/page/n6)
+
+Młyn i tartak były tu już w 1570 roku. [9](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n241/mode/1up) Czy stały w tym samym miejscu, nie wiemy. Nie wiemy też, kto kupił młyn od wdowy.
 
 ### Mowa w Gdańsku
 
@@ -388,13 +422,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **7 IV 1892** — Meteor nad Damerau. [35](https://www.digitale-sammlungen.de/de/view/bsb11554992?page=66)
 
+**4 XI 1893** — Rusza krochmalnia Scheunemanna. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_263_246338/page/n4)
+
+**VII 1896** — Gazeta drukuje skargę związku rolników: do kolei jest za daleko. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_164_257727/page/n0)
+
 **10 VI 1897** — Nagrody za konie w Człuchowie. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507/page/n1)
+
+**24 XI 1897** — Scheunemann w zarządzie nowej spółdzielni. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_278_264819/page/n2)
 
 **27 VII 1899** — Grad jak kurze jaja. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_178_259423)
 
 **11 VIII 1899** — Trasa kolei przez Dąbrowę odpada. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8)
 
 **6 III 1900** — Wesele Berthy Lewinski. [40](https://www.digitale-sammlungen.de/de/view/bsb12070606?page=780)
+
+**X 1900** — Wdowa Tonn sprzedaje młyn i tartak. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_233_260911/page/n6)
 
 **I 1910** — Scheunemann prowadzi w Człuchowie zebranie o prądzie. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_014_165039/page/n1)
 
@@ -909,6 +951,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 98. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 17: Damerau, oba wyznania („par.”), dwie posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
+
+99. [„Der Gesellige”, Grudziądz, nr 263, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_263_246338/page/n4) · DE  
+   Wiadomość z Przechlewa z 5 listopada: poprzedniego dnia ruszyła nowa krochmalnia dziedzica Scheunemanna — Odczyt ze skanu · XII 2026
+
+100. [„Der Gesellige”, Grudziądz, nr 164, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_164_257727/page/n0) · DE  
+   Sprawozdanie o rolnictwie w Prusach Zachodnich w 1895 roku: głos związku rolników „Damerau bei Prechlau” o odległości do kolei — Odczyt ze skanu · XII 2026
+
+101. [„Der Gesellige”, Grudziądz, nr 229, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_229_257792/page/n3) · DE  
+   Ogłoszenie: Przechlewo szuka blacharza; podpisał Scheunemann z Damerau, sekretarz związku — Odczyt ze skanu · XII 2026
+
+102. [„Der Gesellige”, Grudziądz, nr 256, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_256_264783/page/n4) · DE  
+   Narada rolników: plan spółdzielni, statut mają przygotować referent i Scheunemann z Damerau — Odczyt ze skanu · XII 2026
+
+103. [„Der Gesellige”, Grudziądz, nr 278, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_278_264819/page/n2) · DE  
+   Wiadomość z Człuchowa z 25 listopada: założenie spółdzielni i wybór władz — Odczyt ze skanu · XII 2026
+
+104. [Oeffentlicher Anzeiger, dodatek do dziennika urzędowego rejencji gdańskiej, nr 28, 1899](https://archive.org/details/pbc.gda.pl.Nr_28_74323/page/n7) · DE  
+   Nr 2889, ogłoszenie sądu w Człuchowie z 21 czerwca: młynarze Robert i Emilie Tonn przenieśli się do „Adlig Damerau Kreis Schlochau” — Odczyt ze skanu · XII 2026
+
+105. [„Der Gesellige”, Grudziądz, nr 233, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_233_260911/page/n6) · DE  
+   Ogłoszenie: wdowa E. Tonn, „Adl.-Damerau bei Prechlau, Kreis Schlochau”, sprzedaje młyn i tartak — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
