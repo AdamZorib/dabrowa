@@ -110,7 +110,7 @@ W marcu 1878 roku w Elblągu urządzono wystawę masła i serów. Zwiedzają
 
 ### 112 uczniów
 
-W 1887 roku w szkole była jedna klasa i jeden nauczyciel. August Radtke miał 33 lata i 112 uczniów. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) Dwadzieścia lat wcześniej spis szkół katolickich podawał w Dąbrowie 66 dzieci. [11](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) W 1887 roku szkoła była nadal katolicka. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) W wykazie z listopada 1900 roku wieś ma już dwie posady nauczycieli, a przy nazwie wpisano oba wyznania. [98](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
+W 1887 roku w szkole była jedna klasa i jeden nauczyciel. August Radtke miał 33 lata i 112 uczniów. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) Dwadzieścia lat wcześniej spis szkół katolickich podawał w Dąbrowie 66 dzieci. [11](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) W 1887 roku szkoła była nadal katolicka. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) W lipcu 1894 roku posada w Dąbrowie była wolna. Gazeta zaznaczyła, że nauczyciel będzie tam sam. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_166_247414/page/n4) W wykazie z listopada 1900 roku wieś ma już dwie posady nauczycieli, a przy nazwie wpisano oba wyznania. [98](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
 ![Numer 5](assets/szkola-1887.webp)
 
@@ -972,6 +972,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 105. [„Der Gesellige”, Grudziądz, nr 233, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_233_260911/page/n6) · DE  
    Ogłoszenie: wdowa E. Tonn, „Adl.-Damerau bei Prechlau, Kreis Schlochau”, sprzedaje młyn i tartak — Odczyt ze skanu · XII 2026
+
+106. [„Der Gesellige”, Grudziądz, nr 166, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_166_247414/page/n4) · DE  
+   Lista wolnych posad: Damerau w powiecie człuchowskim, jedyny nauczyciel w szkole — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
