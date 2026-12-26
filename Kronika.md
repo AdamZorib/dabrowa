@@ -8,7 +8,7 @@ W średniowieczu wieś nazywała się Dachsdamerow. Po niemiecku „Dachs” to
 
 ### Dacho z Dąbrówki
 
-16 stycznia 1323 roku w Człuchowie spisano dokument o dziesięciu łanach we wsi Mankau w dawnym powiecie chojnickim. Na końcu wymieniono świadków. Ostatni wymieniony z imienia to „Dacho de Damprofka”, Dacho z Dąbrówki. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Wydawca dokumentów uważał go za pana naszej wsi. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najstarsza wzmianka o niej, jaką znamy.
+16 stycznia 1323 roku w Człuchowie spisano dokument o dziesięciu łanach w Mąkowie, po niemiecku Mankau, koło [Dębnicy](https://adamzorib.github.io/debnica/#mankowo1323). Na końcu wymieniono świadków. Ostatni wymieniony z imienia to „Dacho de Damprofka”, Dacho z Dąbrówki. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Wydawca dokumentów uważał go za pana naszej wsi. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najstarsza wzmianka o niej, jaką znamy.
 
 ### Jezioro bez brzegu
 
@@ -92,7 +92,7 @@ Dwa ostatnie wiersze: „Friedrich Gustav Lueder zu Damerau im Kreise Schlochau�
 
 ### Trzy listy do Berlina
 
-Dawniej dzieci z Dąbrowy należały do szkoły w Sąpolnie. Potem wieś odłączono i [tamtejszy nauczyciel Weidemann](https://adamzorib.github.io/sapolno/#weidemann) stracił część pensji. W latach 1869–1871 trzy razy prosił sejm w Berlinie o zwrot pieniędzy. [22](https://www.digitale-sammlungen.de/de/view/bsb10517826?page=1173) [23](https://www.digitale-sammlungen.de/de/view/bsb10517833?page=393) [24](https://www.digitale-sammlungen.de/de/view/bsb10814564?page=470) Czy je dostał, nie wiemy.
+Dawniej dzieci z Dąbrowy należały do szkoły w Sąpolnie. Potem wieś odłączono i [tamtejszy nauczyciel Weidemann](https://adamzorib.github.io/sapolno/#weidemann) stracił część pensji. W latach 1869–1871 uczył już w [Dębnicy](https://adamzorib.github.io/debnica/#weidemann1869). Trzy razy prosił stamtąd sejm w Berlinie o zwrot pieniędzy. [22](https://www.digitale-sammlungen.de/de/view/bsb10517826?page=1173) [23](https://www.digitale-sammlungen.de/de/view/bsb10517833?page=393) [24](https://www.digitale-sammlungen.de/de/view/bsb10814564?page=470) Czy je dostał, nie wiemy.
 
 ## 1871–1918 · Sto dwanaścioro uczniów i konie o 11.45
 
@@ -614,7 +614,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Friedrich Gustav Lueder** — czeladnik młynarski, medal za ratowanie
 
-**Weidemann** — nauczyciel z Sąpolna
+**Weidemann** — nauczyciel, najpierw w Sąpolnie, potem w Dębnicy
 
 **Bernhard i Valeska Scheunemannowie** — właściciele majątku najpóźniej od 1871 roku
 
