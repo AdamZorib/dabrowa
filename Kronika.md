@@ -110,7 +110,7 @@ W marcu 1878 roku w Elblągu urządzono wystawę masła i serów. Zwiedzają
 
 ### 112 uczniów
 
-W 1887 roku w szkole była jedna klasa i jeden nauczyciel. August Radtke miał 33 lata i 112 uczniów. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) Dwadzieścia lat wcześniej spis szkół katolickich podawał w Dąbrowie 66 dzieci. [11](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+W 1887 roku w szkole była jedna klasa i jeden nauczyciel. August Radtke miał 33 lata i 112 uczniów. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) Dwadzieścia lat wcześniej spis szkół katolickich podawał w Dąbrowie 66 dzieci. [11](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) W 1887 roku szkoła była nadal katolicka. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) W wykazie z listopada 1900 roku wieś ma już dwie posady nauczycieli, a przy nazwie wpisano oba wyznania. [98](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
 ![Numer 5](assets/szkola-1887.webp)
 
@@ -710,7 +710,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 27, życiorys: ur. 18 VI 1867 w Neu-Gutzmerow, Kr. Stolp, syn zmarłego dziedzica Bernharda Scheunemanna i Valeski z domu Koerner, ewangelik. — Odczyt ze skanu · XII 2026
 
 32. [Matrikeln und Verzeichnisse der Pommerschen Ritterschaft, 1863](https://www.digitale-sammlungen.de/de/view/bsb10013369?page=671) · DE  
-   Nr 87: Bernhard Franz Scheunemann, Neu-Gutzmerow, kupione od ojca w 1854 roku za 51 000 talarów. — Tekst rozpoznany maszynowo · XII 2026
+   Nr 87: Bernhard Franz Scheunemann, Neu-Gutzmerow, kupione od ojca w 1854 roku za 51 000 talarów. — Tekst rozpoznany maszynowo · XII 2026
 
 33. [Sprawozdanie gimnazjum w Chojnicach za rok szkolny 1891/92](https://archive.org/details/kpbc.umk.pl.579_konitz_konigliches_1892_210164) · DE  
    Leo Scheunemann, ur. 28 VII 1871 w Damerau, Kr. Schlochau, ewangelik; ojciec: dziedzic w Damerau. — Tekst rozpoznany maszynowo · XII 2026
@@ -906,6 +906,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 97. [„Die Presse”, Toruń, nr 14, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_014_165039/page/n1) · DE  
    Wiadomość z Człuchowa z 12 stycznia: zebranie w sprawie spółdzielni elektrycznej — Odczyt ze skanu · XII 2026
+
+98. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 17: Damerau, oba wyznania („par.”), dwie posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
