@@ -72,6 +72,10 @@ Płacić można było przez lata. [16](https://www.digitale-sammlungen.de/de/vie
 
 10 września 1840 roku w Królewcu składano hołd nowemu królowi, Fryderykowi Wilhelmowi IV. Na liście obecnych jest „Körner auf Damerau”. [17](https://www.digitale-sammlungen.de/de/view/bsb10014247?page=213) Był też posłem na sejm prowincji. [18](https://www.digitale-sammlungen.de/de/view/bsb10504559?page=1051) W swoich dobrach oskarżał ludzi w drobnych sprawach policyjnych. W 1857 roku sam poprosił, żeby go z tego zwolnić. [20](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=205)
 
+### Młyn i folusz
+
+W lutym 1852 roku sąd w Człuchowie odwołał licytację. 19 maja o jedenastej miał pójść pod młotek młyn Josepha Dupicka w Dąbrowie, pod numerem 18. Mielono tam zboże, ale był też [folusz](https://adamzorib.github.io/czarne/slownik.html#folusz). Ziemia pod młynem nie należała do Dupicka, trzymał ją w wieczystej dzierżawie. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FACY6L65S6QEMJNPTGWJWNCGK3OP7XYX?issuepage=8) Dlaczego licytację odwołano, nie wiemy.
+
 ### Weź jedzenie ze sobą
 
 Wiosną 1860 roku zbierano pieniądze dla głodujących w powiecie. Gazeta w Gdańsku wydrukowała wtedy list z Człuchowa. Jego autor pisał, że pomocy potrzebują Kaszubi, mniej więcej jedna piąta mieszkańców. Podróżnych ostrzegano, żeby do Człuchowa nie jechali bez kosza z jedzeniem. [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67607843/page/n1)
@@ -96,7 +100,7 @@ Pod koniec XIX wieku Damerau było podzielone na dwoje. Obok siebie leżały wie
 
 ### Dwór
 
-Bernhard Scheunemann przyszedł spod Słupska. [32](https://www.digitale-sammlungen.de/de/view/bsb10013369?page=671) Ożenił się z Valeską z domu Körner, a tak nazywał się poprzedni dziedzic Damerau. [31](https://www.digitale-sammlungen.de/de/view/bsb11594069?page=27) [20](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=205) Dwór przeszedł więc pewnie do niego przez ten ślub. W 1871 roku urodził się już tutaj Leo Scheunemann, syn dziedzica. [33](https://archive.org/details/kpbc.umk.pl.579_konitz_konigliches_1892_210164)
+Bernhard Scheunemann przyszedł spod Słupska. [32](https://www.digitale-sammlungen.de/de/view/bsb10013369?page=671) Ożenił się z Valeską z domu Körner, a tak nazywał się poprzedni dziedzic Damerau. [31](https://www.digitale-sammlungen.de/de/view/bsb11594069?page=27) [20](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=205) Dwór przeszedł więc do niego przez ten ślub. Potwierdza to rodowód wydrukowany w 1912 roku: majątek przejęła Valeska, córka Wilhelma Körnera i Aurory z domu Koenigk. Przy nazwisku Scheunemanna stoi tam majątek Rabuhn pod Kołobrzegiem. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HGUUEFX25PEURZ6OR7SM4EDGGG5J5HBZ?issuepage=6) W 1871 roku urodził się już tutaj Leo Scheunemann, syn dziedzica. [33](https://archive.org/details/kpbc.umk.pl.579_konitz_konigliches_1892_210164)
 
 Trzej synowie dziedzica zdali maturę w Chojnicach. Johannes w 1884 roku chciał zostać leśnikiem, ale dwa lata później był rolnikiem. Walter, urodzony w Dąbrowie 12 stycznia 1873 roku, wybrał w 1891 roku medycynę. Leo pół roku później wybrał wojsko. Ojciec nie dożył żadnej z tych matur. [84](https://archive.org/details/kpbc.umk.pl.572_konitz_konigliches_1884_210153/page/n47) [85](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n47) [86](https://archive.org/details/kpbc.umk.pl.578_konitz_konigliches_1891_001_217378/page/n37) [87](https://archive.org/details/kpbc.umk.pl.579_konitz_konigliches_1892_210164/page/n29)
 
@@ -107,6 +111,12 @@ Ludzie we dworze byli w większości przyjezdni. W 1871 roku mieszkało tam 1
 ### Masło z Dąbrowy
 
 W marcu 1878 roku w Elblągu urządzono wystawę masła i serów. Zwiedzający chodzili z nożykami i próbowali. Najwyższą ocenę dostała jedna spółdzielnia. Następną, „fein”, przyznano 21 razy. Gorszych ocen było ponad sto. „Fein” dostało świeże masło pana Kypke z Dąbrowy. [90](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81665496/page/n0) [91](https://www.digitale-sammlungen.de/de/view/bsb11363625?page=69) Kim był Kypke, nie wiemy. Może prowadził dwór za Scheunemannów.
+
+W styczniu 1889 roku dwór sprzedawał masło już przez berlińską gazetę. Było „codziennie świeże”. Dziewięć funtów, czyli cztery i pół kilograma, kosztowało 9 marek i 90 fenigów. Wysyłano je pocztą, za pobraniem albo za pieniądze z góry. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EU5A6IOE52MOXCUOA623NAKPVTU3PWFL?issuepage=8)
+
+![Masło z dworu](assets/u_maslo1889.webp)
+
+Ogłoszenie dworu w berlińskiej gazecie, 26 stycznia 1889 roku. Damerau to Dąbrowa. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EU5A6IOE52MOXCUOA623NAKPVTU3PWFL?issuepage=8)
 
 ### 112 uczniów
 
@@ -141,6 +151,16 @@ Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy pow
 ![„Neuerbaute Stärkefabrik”](assets/u_krochmalnia1893.webp)
 
 Po polsku: nowo zbudowana fabryka krochmalu. Początek wiadomości mówi o pożarze w Przechlewie. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_263_246338/page/n4)
+
+### „Serdeczna prośba!”
+
+Około 1881 roku na odległych polach Dąbrowy osiadł człowiek z rodziną. Oszczędzali na wszystkim, postawili małe gospodarstwo i uprawili ziemię. 4 września 1895 roku męża i żony nie było w domu, kiedy wybuchł pożar. Spaliły się wszystkie budynki, meble, całe żniwa, dziesięć owiec i pięć świń. Z ubezpieczenia należało się 1900 marek. Zwierząt i sprzętów mali gospodarze nie mogli ubezpieczyć. Mieli drewniane budynki pod słomą i żadne towarzystwo ich nie przyjmowało. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LB3IBK5CLLQFXEDMIT762QXO7JRHGJRD?issuepage=4)
+
+„Ten człowiek jest bankrutem, jeśli nie przyjdzie pomoc, szybka pomoc”, wydrukowała berlińska gazeta rolników. Datki zbierał pastor Endemann z [Sąpolna](https://adamzorib.github.io/sapolno/). Razem z nim podpisali się trzej właściciele majątków, w tym Scheunemann. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LB3IBK5CLLQFXEDMIT762QXO7JRHGJRD?issuepage=4) [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U67XLVOL7TZSYJRHAW455JLCIJEPAOS4?issuepage=10) Nazwiska pogorzelca nie podano. Czy ktoś mu pomógł, nie wiemy.
+
+![„Herzliche Bitte!”](assets/u_prosba1895.webp)
+
+Po polsku: serdeczna prośba. Odezwa po pożarze w berlińskiej gazecie, 1 października 1895 roku. Dalszą listę podpisów odcięto. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U67XLVOL7TZSYJRHAW455JLCIJEPAOS4?issuepage=10)
 
 ### Daleko do kolei
 
@@ -210,6 +230,12 @@ W grudniu 1906 roku Scheunemann z Dąbrowy mówił w Gdańsku, na obradach i
 
 W styczniu 1910 roku Scheunemann z Dąbrowy poprowadził w [Człuchowie](https://adamzorib.github.io/czluchow/) zebranie, na którym chciano założyć spółdzielnię elektryczną. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_014_165039/page/n1) O dalszych planach elektrowni opowiada [kronika Człuchowa](https://adamzorib.github.io/czluchow/#prad1912).
 
+### Dom na dwie połowy
+
+We wrześniu 1893 roku spalił się w Dąbrowie dom ze stajnią. Połowa należała do Ferdinanda i Idy Hackbarthów. Druga połowa należała do robotników Carla i Franza Stachów, ale ich dawno tu nie było. Wyjechali jeszcze przed 1870 rokiem, „podobno do Rosji”. Ubezpieczenie wyliczyło 330 marek. Hackbarthowie nie dostali nic, bo bez Stachów nie można było wypłacić pieniędzy. Tak opisali to w pozwie. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZGO42SDB4YRPVP2GUYTU5GQXUT65JDP7?issuepage=15)
+
+W maju 1909 roku, prawie szesnaście lat po pożarze, Hackbarthowie pozwali Stachów do sądu. Chcieli dostać swoje 165 marek. Adresu Stachów nikt nie znał, więc wezwanie wydrukowano w gazecie. Rozprawę wyznaczono na 2 lipca. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZGO42SDB4YRPVP2GUYTU5GQXUT65JDP7?issuepage=15) Jak to się skończyło, nie wiemy.
+
 ### Stopione monety
 
 Na Wielkanoc 1912 roku w domach przy dworze wybuchł pożar. Ktoś pewnie nieostrożnie obszedł się z węglami z pieca chlebowego. Spłonęły trzy domy i obory. Sześć rodzin zostało bez dachu. Dzieci wyniesiono w ostatniej chwili. Zginęły trzy sztuki bydła i trzy świnie. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_084_166569/page/n5)
@@ -224,6 +250,8 @@ Kilku rodzinom spaliły się oszczędności. Banknoty przepadły. Monety znalezi
 
 20 lipca 1912 roku wojsko przyjeżdżało do Damerau kupować młode konie. Gazeta podała godzinę co do minuty: 11.45. [45](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_071_166556)
 
+Pod koniec października 1918 roku, w ostatnich tygodniach wojny, gazeta napisała, że Scheunemannowi ukradziono dwa cenne konie razem z dobrą uprzężą i wozem. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HVLSSL6FXFN4X5ZJFNY5GJTCJ2B36KWY?issuepage=3)
+
 ### Pierwsza wojna
 
 W spisie rannych, zaginionych i zabitych żołnierzy przy Damerau stoi około 45 nazwisk. Przy jedenastu jest słowo „tot”, nie żyje. [46](https://doi.org/10.5281/zenodo.18330751) Kilka wpisów może dotyczyć osady o tej samej nazwie pod Człuchowem.
@@ -233,6 +261,14 @@ W środku wojny regulowano koło Dąbrowy rzeczkę Lipczynkę. W listopadzie 1
 ## 1918–1945 · Stół do bilardu i obrazy, które przepadły
 
 Po 1920 roku Damerau zostało w Niemczech, a nowa granica biegła kilka kilometrów na wschód od wsi. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) O dworze i jego ludziach wiemy z tych lat sporo. O samej wojnie prawie nic.
+
+### „Niemiecka okolica”
+
+W lutym 1919 roku, trzy miesiące po wojnie, Scheunemann szukał do biura rachmistrza albo rachmistrzyni. Trzeba było znać stenografię i pisać na maszynie. Na początek płacił tysiąc marek. Pod adresem dopisał w nawiasie: „niemiecka okolica”. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6M7TTFHVU3GD2SJGYJHLZQXDXYLIJL2V?issuepage=4) Po co, nie wyjaśnił. Pewnie chodziło o to, że nikt jeszcze nie wiedział, gdzie pobiegnie granica z Polską.
+
+### Chicago, Dąbrowa, Berlin
+
+8 kwietnia 1920 roku zmarła Pauline Lewinsky z domu Fleischer. Miała ponad dziewięćdziesiąt lat. Rodzina podpisała nekrolog w berlińskiej gazecie z kilku miejsc naraz. Są wśród nich Chicago, „Damerau koło Prechlau”, Chojnice i Berlin. Pogrzeb zapowiedziano na 12 kwietnia w Chojnicach. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/33PZ6UPGDNP5WVCTLICR7L5CP573KE72?issuepage=10) Prawie tak samo nazywała się Bertha, której wesele było tu w 1900 roku. [40](https://www.digitale-sammlungen.de/de/view/bsb12070606?page=780) Czy to jedna rodzina, nie wiemy na pewno.
 
 ### Strajk
 
@@ -408,6 +444,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **10 IX 1840** — Körner składa hołd w Królewcu. [17](https://www.digitale-sammlungen.de/de/view/bsb10014247?page=213)
 
+**II 1852** — Sąd odwołuje licytację młyna i folusza. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FACY6L65S6QEMJNPTGWJWNCGK3OP7XYX?issuepage=8)
+
 **15 V 1868** — Medal dla czeladnika Luedera. [21](https://www.digitale-sammlungen.de/de/view/bsb10486504?page=593)
 
 **1869–1871** — Nauczyciel Weidemann trzy razy pisze do sejmu. [22](https://www.digitale-sammlungen.de/de/view/bsb10517826?page=1173) [24](https://www.digitale-sammlungen.de/de/view/bsb10814564?page=470)
@@ -424,6 +462,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **4 XI 1893** — Rusza krochmalnia Scheunemanna. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_263_246338/page/n4)
 
+**4 IX 1895** — Pożar gospodarstwa pod Dąbrową. Pastor zbiera datki. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LB3IBK5CLLQFXEDMIT762QXO7JRHGJRD?issuepage=4)
+
 **VII 1896** — Gazeta drukuje skargę związku rolników: do kolei jest za daleko. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_164_257727/page/n0)
 
 **10 VI 1897** — Nagrody za konie w Człuchowie. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507/page/n1)
@@ -438,13 +478,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1900** — Wdowa Tonn sprzedaje młyn i tartak. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_233_260911/page/n6)
 
+**V 1909** — Hackbarthowie pozywają nieobecnych Stachów. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZGO42SDB4YRPVP2GUYTU5GQXUT65JDP7?issuepage=15)
+
 **I 1910** — Scheunemann prowadzi w Człuchowie zebranie o prądzie. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_014_165039/page/n1)
 
 **IV 1912** — Pożar trzech domów przy dworze. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_084_166569/page/n5)
 
 **20 VII 1912** — Wojsko kupuje konie. [45](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_071_166556)
 
+**X 1918** — Gazeta: z dworu skradziono dwa konie z wozem. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HVLSSL6FXFN4X5ZJFNY5GJTCJ2B36KWY?issuepage=3)
+
+**II 1919** — Scheunemann szuka rachmistrza. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6M7TTFHVU3GD2SJGYJHLZQXDXYLIJL2V?issuepage=4)
+
 **1920** — Strajk robotników z majątku. [53](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
+
+**8 IV 1920** — Umiera Pauline Lewinsky. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/33PZ6UPGDNP5WVCTLICR7L5CP573KE72?issuepage=10)
 
 **4 XII 1922** — Wypadek na polowaniu. Hans Scheunemann umiera cztery dni później. [48](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
@@ -975,6 +1023,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 106. [„Der Gesellige”, Grudziądz, nr 166, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_166_247414/page/n4) · DE  
    Lista wolnych posad: Damerau w powiecie człuchowskim, jedyny nauczyciel w szkole — Odczyt ze skanu · XII 2026
+
+107. [Königlich Preußischer Staats-Anzeiger, 15 II 1852](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FACY6L65S6QEMJNPTGWJWNCGK3OP7XYX?issuepage=8) · DE  
+   s. 8: odwołana licytacja młyna i folusza Josepha Dupicka. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+108. [Tägliche Rundschau (Berlin), 26 I 1889](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EU5A6IOE52MOXCUOA623NAKPVTU3PWFL?issuepage=8) · DE  
+   s. 8: ogłoszenie dworu Damerau o maśle. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+109. [Deutsche Tageszeitung (Berlin), 30 IX 1895](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LB3IBK5CLLQFXEDMIT762QXO7JRHGJRD?issuepage=4) · DE  
+   s. 4: odezwa „Herzliche Bitte!”. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+110. [Deutsche Tageszeitung (Berlin), 1 X 1895](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U67XLVOL7TZSYJRHAW455JLCIJEPAOS4?issuepage=10) · DE  
+   s. 10: ta sama odezwa z pełną listą podpisów. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+111. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 25 V 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZGO42SDB4YRPVP2GUYTU5GQXUT65JDP7?issuepage=15) · DE  
+   s. 15: pozew małżeństwa Hackbarthów przeciw Stachom. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+112. [Deutsche Tageszeitung (Berlin), 22 IX 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HGUUEFX25PEURZ6OR7SM4EDGGG5J5HBZ?issuepage=6) · DE  
+   s. 6: wspomnienie rodzinne z rodowodem Koenigków i Körnerów. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+113. [Königsberger Hartungsche Zeitung, 25 X 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HVLSSL6FXFN4X5ZJFNY5GJTCJ2B36KWY?issuepage=3) · DE  
+   s. 3: kradzież koni w Damerau. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+114. [Deutsche Tageszeitung (Berlin), 21 II 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6M7TTFHVU3GD2SJGYJHLZQXDXYLIJL2V?issuepage=4) · DE  
+   s. 4: ogłoszenie Scheunemanna o posadzie. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+115. [Berliner Tageblatt, 11 IV 1920, wydanie poranne](https://www.deutsche-digitale-bibliothek.de/newspaper/item/33PZ6UPGDNP5WVCTLICR7L5CP573KE72?issuepage=10) · DE  
+   s. 10: nekrolog Pauline Lewinsky. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
