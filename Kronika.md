@@ -28,7 +28,7 @@ Początek przywileju. Rozstrzelonym drukiem: Jakub dostaje dwie części, a bra
 
 Od każdej z tych dwóch części, większej i mniejszej, należała się Krzyżakom jedna służba w zbroi na wyprawach i pomoc przy budowie zamków. Od każdego [łanu](https://adamzorib.github.io/czarne/slownik.html#lan) oddawali korzec owsa. Do tego każda część dawała raz w roku, na świętego Marcina, funt wosku i jeden fenig. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Jezioro Rybno miało już wtedy brzegi. Dokument mówi, że leży w granicach wsi „z obu brzegami” i z łąkami dookoła. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Brzegi jeziora Rybno należały już wtedy do wsi. Dokument mówi, że jezioro leży w granicach wsi „z obu brzegami” i z łąkami dookoła. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Dzieci brata
 
@@ -50,7 +50,7 @@ Wieś była prywatna. Należała do szlachty, potem do banku, a potem do dziedz
 
 ### Dwie wdowy
 
-W 1653 roku panią wsi była wdowa, Anna Garczyńska. Mieszkał tu młynarz i siedmiu [zagrodników](https://adamzorib.github.io/czarne/slownik.html#gbur). [10](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) W 1741 roku właścicielem był Jakub Wąglikowski, a zaraz po nim Wojciech Prądzyński. [10](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Trzydzieści lat później pruscy urzędnicy zapisali tu Teresę Prądzyńską. Znowu wdowę. [12](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=44)
+W 1653 roku panią wsi była wdowa, Anna Garczyńska. Mieszkał tu młynarz i siedmiu [zagrodników](https://adamzorib.github.io/czarne/slownik.html#gbur). [10](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) W 1741 roku właścicielem był Jakub Wąglikowski, a zaraz po nim Wojciech Prądzyński. [10](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Trzydzieści lat później pruscy urzędnicy zapisali tu wdowę, Teresę Prądzyńską. [12](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=44)
 
 W 1773 roku Prądzyński wystawił jezuitom z Chojnic dokument na trzy tysiące złotych długu. [10](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Jeszcze w 1789 roku wieś należała do tej rodziny. Miała wtedy dwadzieścia [dymów](https://adamzorib.github.io/czarne/slownik.html#dym). [13](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=188)
 
@@ -76,7 +76,7 @@ Płacić można było przez lata. [16](https://www.digitale-sammlungen.de/de/vie
 
 W lutym 1852 roku sąd w Człuchowie odwołał licytację. 19 maja o jedenastej miał pójść pod młotek młyn Josepha Dupicka w Dąbrowie, pod numerem 18. Mielono tam zboże, ale był też [folusz](https://adamzorib.github.io/czarne/slownik.html#folusz). Ziemia pod młynem nie należała do Dupicka, trzymał ją w wieczystej dzierżawie. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FACY6L65S6QEMJNPTGWJWNCGK3OP7XYX?issuepage=8) Dlaczego licytację odwołano, nie wiemy.
 
-### Weź jedzenie ze sobą
+### Głód w powiecie, zboże z dworu
 
 Wiosną 1860 roku zbierano pieniądze dla głodujących w powiecie. Gazeta w Gdańsku wydrukowała wtedy list z Człuchowa. Jego autor pisał, że pomocy potrzebują Kaszubi, mniej więcej jedna piąta mieszkańców. Podróżnych ostrzegano, żeby do Człuchowa nie jechali bez kosza z jedzeniem. [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67607843/page/n1)
 
@@ -104,7 +104,9 @@ Bernhard Scheunemann przyszedł spod Słupska. [32](https://www.digitale-sammlun
 
 Trzej synowie dziedzica zdali maturę w Chojnicach. Johannes w 1884 roku chciał zostać leśnikiem, ale dwa lata później był rolnikiem. Walter, urodzony w Dąbrowie 12 stycznia 1873 roku, wybrał w 1891 roku medycynę. Leo pół roku później wybrał wojsko. Ojciec nie dożył żadnej z tych matur. [84](https://archive.org/details/kpbc.umk.pl.572_konitz_konigliches_1884_210153/page/n47) [85](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n47) [86](https://archive.org/details/kpbc.umk.pl.578_konitz_konigliches_1891_001_217378/page/n37) [87](https://archive.org/details/kpbc.umk.pl.579_konitz_konigliches_1892_210164/page/n29)
 
-Dwór miał własną krochmalnię. [37](https://www.digitale-sammlungen.de/de/view/bsb11815715?page=374) W 1903 roku prowadziła go wdowa. Miała 785 hektarów, 44 konie, 138 sztuk bydła i 473 owce. [42](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up)
+Dwór miał własną krochmalnię. [37](https://www.digitale-sammlungen.de/de/view/bsb11815715?page=374) W 1903 roku właścicielką była wdowa Scheunemann. Miała 785 hektarów, 44 konie, 138 sztuk bydła i 473 owce. [42](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up)
+
+### Kto mieszkał we dworze
 
 Ludzie we dworze byli w większości przyjezdni. W 1871 roku mieszkało tam 158 osób, a na miejscu urodziło się tylko 45. [25](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Prawie cała wieś podawała język niemiecki. We dworze było inaczej. W 1905 roku 21 osób podało język kaszubski. Pięć lat później kaszubskiego nie podał nikt, za to 41 osób podało polski. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Czy to byli ci sami ludzie, tylko inaczej zapisani, nie wiemy. Ksiądz, który pisał hasło do słownika geograficznego, uznał całą parafię Przechlewo za niemiecką. Konstanty Kościński poprawił go w 1909 roku: wielu Kaszubów, pisał, „zaliczonych bywa do Niemców”. [11](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
@@ -118,7 +120,13 @@ W styczniu 1889 roku dwór sprzedawał masło już przez berlińską gazetę. 
 
 Ogłoszenie dworu w berlińskiej gazecie, 26 stycznia 1889 roku. Damerau to Dąbrowa. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EU5A6IOE52MOXCUOA623NAKPVTU3PWFL?issuepage=8)
 
-### 112 uczniów
+### Dom na dwa języki
+
+Johann Tyborski urodził się w 1857 roku w Konarzynkach. Miał 27 lat, gdy ożenił się z siedemnastoletnią Gertrudą z Dąbrowy. Ona nie znała polskiego, a potem nie znały go też dzieci. On modlił się po polsku. Lubił porozmawiać po polsku z księdzem z [Przechlewa](https://adamzorib.github.io/przechlewo/). [51](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-7-2022.pdf)
+
+Trzy ich córki zostały zakonnicami. Wnuk wyjechał na misje do Afryki Południowej. Drewniany krzyż Johanna Tyborskiego stoi do dziś na cmentarzu w Dąbrowie. [51](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-7-2022.pdf)
+
+### 112 uczniów i jeden nauczyciel
 
 W 1887 roku w szkole była jedna klasa i jeden nauczyciel. August Radtke miał 33 lata i 112 uczniów. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) Dwadzieścia lat wcześniej spis szkół katolickich podawał w Dąbrowie 66 dzieci. [11](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) W 1887 roku szkoła była nadal katolicka. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) W lipcu 1894 roku posada w Dąbrowie była wolna. Gazeta zaznaczyła, że nauczyciel będzie tam sam. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_166_247414/page/n4) W wykazie z listopada 1900 roku wieś ma już dwie posady nauczycieli, a przy nazwie wpisano oba wyznania. [98](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
@@ -136,7 +144,7 @@ Po dwóch godzinach znalazła go żona. Dopiero po dwóch dniach odzyskał przyt
 
 Wiadomość z powiatu człuchowskiego w toruńskiej gazecie. Dwa kawałki, bo tekst przechodzi do drugiej szpalty. [30](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_155_152608)
 
-### Jezioro na zdjęciu
+### Botanik nad Gliną i Linem
 
 Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 30 sierpnia był nad Gliną, którą widać na zdjęciu na górze tej strony, i nad sąsiednim jeziorem Lino. W Glinie było mnóstwo moczarki, która przywędrowała z Ameryki. W Linie kwitła brzeżyca, a na dnie, w płytkiej wodzie, siedział poryblin. Obie rośliny lubią bardzo czystą wodę. Nazajutrz profesor obejrzał jeziora na północ od Dąbrowy. [88](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102)
 
@@ -240,15 +248,17 @@ Dnia gazeta nie podała. Najpewniej była to ta sama noc. Czy Weiland postawił 
 
 W grudniu 1906 roku Scheunemann z Dąbrowy mówił w Gdańsku, na obradach izby rolniczej, o „kwestii robotniczej”. Gazeta nie podała, co powiedział. O drugim mówcy zapisała, że „nie wniósł nowych myśli”. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592521/page/n0)
 
-W styczniu 1910 roku Scheunemann z Dąbrowy poprowadził w [Człuchowie](https://adamzorib.github.io/czluchow/) zebranie, na którym chciano założyć spółdzielnię elektryczną. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_014_165039/page/n1) O dalszych planach elektrowni opowiada [kronika Człuchowa](https://adamzorib.github.io/czluchow/#prad1912).
-
 ### Dom na dwie połowy
 
 We wrześniu 1893 roku spalił się w Dąbrowie dom ze stajnią. Połowa należała do Ferdinanda i Idy Hackbarthów. Druga połowa należała do robotników Carla i Franza Stachów, ale ich dawno tu nie było. Wyjechali jeszcze przed 1870 rokiem, „podobno do Rosji”. Ubezpieczenie wyliczyło 330 marek. Hackbarthowie nie dostali nic, bo bez Stachów nie można było wypłacić pieniędzy. Tak opisali to w pozwie. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZGO42SDB4YRPVP2GUYTU5GQXUT65JDP7?issuepage=15)
 
 W maju 1909 roku, prawie szesnaście lat po pożarze, Hackbarthowie pozwali Stachów do sądu. Chcieli dostać swoje 165 marek. Adresu Stachów nikt nie znał, więc wezwanie wydrukowano w gazecie. Rozprawę wyznaczono na 2 lipca. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZGO42SDB4YRPVP2GUYTU5GQXUT65JDP7?issuepage=15) Jak to się skończyło, nie wiemy.
 
-### Stopione monety
+### Zebranie o prądzie
+
+W styczniu 1910 roku Scheunemann z Dąbrowy poprowadził w [Człuchowie](https://adamzorib.github.io/czluchow/) zebranie, na którym chciano założyć spółdzielnię elektryczną. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_014_165039/page/n1) O dalszych planach elektrowni opowiada [kronika Człuchowa](https://adamzorib.github.io/czluchow/#prad1912).
+
+### Pożar domów przy dworze
 
 Na Wielkanoc 1912 roku w domach przy dworze wybuchł pożar. Ktoś pewnie nieostrożnie obszedł się z węglami z pieca chlebowego. Spłonęły trzy domy i obory. Sześć rodzin zostało bez dachu. Dzieci wyniesiono w ostatniej chwili. Zginęły trzy sztuki bydła i trzy świnie. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_084_166569/page/n5)
 
@@ -258,11 +268,9 @@ Wiadomość o pożarze trzech domów przy dworze w Dąbrowie. Gazeta z Toruni
 
 Kilku rodzinom spaliły się oszczędności. Banknoty przepadły. Monety znaleziono potem stopione. Budynki były ubezpieczone, rzeczy ludzi nie. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_084_166569/page/n5)
 
-### Punktualnie o 11.45
+### Konie dla wojska
 
 20 lipca 1912 roku wojsko przyjeżdżało do Damerau kupować młode konie. Gazeta podała godzinę co do minuty: 11.45. [45](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_071_166556)
-
-Pod koniec października 1918 roku, w ostatnich tygodniach wojny, gazeta napisała, że Scheunemannowi ukradziono dwa cenne konie razem z dobrą uprzężą i wozem. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HVLSSL6FXFN4X5ZJFNY5GJTCJ2B36KWY?issuepage=3)
 
 ### Pierwsza wojna
 
@@ -270,15 +278,17 @@ W spisie rannych, zaginionych i zabitych żołnierzy przy Damerau stoi około 
 
 W środku wojny regulowano koło Dąbrowy rzeczkę Lipczynkę. W listopadzie 1915 roku spółka szukała przez gazetę robotników do ziemi, darni i faszyny. Obiecywała wysokie dniówki i dobrą kwaterę. [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.280.24008979)
 
+Pod koniec października 1918 roku, w ostatnich tygodniach wojny, gazeta napisała, że Scheunemannowi ukradziono dwa cenne konie razem z dobrą uprzężą i wozem. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HVLSSL6FXFN4X5ZJFNY5GJTCJ2B36KWY?issuepage=3)
+
 ## 1918–1945 · Stół do bilardu i obrazy, które przepadły
 
 Po 1920 roku Damerau zostało w Niemczech, a nowa granica biegła kilka kilometrów na wschód od wsi. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) O dworze i jego ludziach wiemy z tych lat sporo. O samej wojnie prawie nic.
 
-### „Niemiecka okolica”
+### Posada w „niemieckiej okolicy”
 
 W lutym 1919 roku, trzy miesiące po wojnie, Scheunemann szukał do biura rachmistrza albo rachmistrzyni. Trzeba było znać stenografię i pisać na maszynie. Na początek płacił tysiąc marek. Pod adresem dopisał w nawiasie: „niemiecka okolica”. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6M7TTFHVU3GD2SJGYJHLZQXDXYLIJL2V?issuepage=4) Po co, nie wyjaśnił. Pewnie chodziło o to, że nikt jeszcze nie wiedział, gdzie pobiegnie granica z Polską.
 
-### Chicago, Dąbrowa, Berlin
+### Nekrolog Pauline Lewinsky
 
 8 kwietnia 1920 roku zmarła Pauline Lewinsky z domu Fleischer. Miała ponad dziewięćdziesiąt lat. Rodzina podpisała nekrolog w berlińskiej gazecie z kilku miejsc naraz. Są wśród nich Chicago, „Damerau koło Prechlau”, Chojnice i Berlin. Pogrzeb zapowiedziano na 12 kwietnia w Chojnicach. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/33PZ6UPGDNP5WVCTLICR7L5CP573KE72?issuepage=10) Prawie tak samo nazywała się Bertha, której wesele było tu w 1900 roku. [40](https://www.digitale-sammlungen.de/de/view/bsb12070606?page=780) Czy to jedna rodzina, nie wiemy na pewno.
 
@@ -292,7 +302,7 @@ Majątek miał ponad 760 hektarów. Należał do Hansa Scheunemanna. Miał on te
 
 4 grudnia 1922 roku pojechał na polowanie na zające koło Płaszczycy. Chorował na żołądek, więc nie strzelał. Siedział z żoną z tyłu wozu i żartował z myśliwych. O czwartej było po wszystkim. Leśniczy z Suszki wrócił jeszcze z psem i postrzelonym zającem. Naładowaną strzelbę położył na wozie. Kiedy podniósł koc, wypaliła. [48](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
-Scheunemanna położono w Płaszczycy na stole do bilardu. Leżał tam dwie godziny. Po lekarza pojechano za granicę państwa, do Chojnic. Potem trzeba było odśnieżyć drogę do stacji w [Sąpolnie](https://adamzorib.github.io/sapolno/). Na stół operacyjny w Słupsku ranny trafił po dwudziestu godzinach. Zmarł 8 grudnia. [48](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
+Scheunemanna położono w Płaszczycy na stole do bilardu. Leżał tam dwie godziny. Po doktora Łukowicza pojechano za granicę państwa, do Chojnic. Potem trzeba było odśnieżyć drogę do stacji w [Sąpolnie](https://adamzorib.github.io/sapolno/). Na stół operacyjny w Słupsku ranny trafił po dwudziestu godzinach. Zmarł 8 grudnia. [48](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
 16 grudnia pisała o tym gazeta w Bydgoszczy. Strzelba leżała na wozie obok Scheunemanna, a strzał przeszedł przez futro. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74333993/page/n2) O kocu i leśniczym nie wspomniała.
 
@@ -310,29 +320,23 @@ Majątkiem zajęła się wdowa, Maria. Grała na pianinie Chopina. [48](https://
 
 Dwie klasy, 41 chłopców i 38 dziewcząt. Litera „s” oznacza szkołę wspólną dla obu wyznań. Zestawione z jednej strony. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
 
-### Dom na dwa języki
-
-Johann Tyborski urodził się w 1857 roku w Konarzynkach. Miał 27 lat, gdy ożenił się z siedemnastoletnią Gertrudą z Dąbrowy. Ona nie znała polskiego, a potem nie znały go też dzieci. On modlił się po polsku. Lubił porozmawiać po polsku z księdzem z [Przechlewa](https://adamzorib.github.io/przechlewo/). [51](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-7-2022.pdf)
-
-Trzy ich córki zostały zakonnicami. Wnuk wyjechał na misje do Afryki Południowej. Drewniany krzyż Johanna Tyborskiego stoi do dziś na cmentarzu w Dąbrowie. [51](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-7-2022.pdf)
-
-### Grób w gazecie
+### Grób sprzed ponad dwóch tysięcy lat
 
 We wrześniu 1936 roku gazeta „Der Gesellige” napisała o znaleziskach z Damerau. Były tam rzeczy z epoki kamienia i grób sprzed ponad dwóch tysięcy lat. [55](https://polona.pl/preview/9d949249-4ef0-4764-8c08-8b9921a6ddaa) W 2006 roku kamienną siekierkę znalezioną koło Dąbrowy pokazywano jako najstarszy zabytek w izbie pamięci w Przechlewie. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81645) To najpewniej inne znalezisko, bo izbę założono dopiero w 1975 roku, a gazeta podaje polskie nazwisko znalazcy.
 
 ### Malarz
 
-Młodszy syn z dworu, Hellmuth Scheunemann, urodził się w 1911 roku. Wybrał inną drogę niż starszy brat. [49](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-15-2024.pdf) Uczył się w Szczecinie i w Berlinie. Obrazy, które namalował przed 1946 rokiem, przepadły co do jednego. [50](https://hellmuth-scheunemann.de)
+Hellmuth, młodszy syn Hansa Scheunemanna, urodził się w 1911 roku. Wybrał inną drogę niż starszy brat. [49](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-15-2024.pdf) Uczył się w Szczecinie i w Berlinie. Obrazy, które namalował przed 1946 rokiem, przepadły co do jednego. [50](https://hellmuth-scheunemann.de)
 
 Wrócił z niewoli i zaczął od nowa. Malował angielskich żołnierzy za kawę i papierosy. Szło mu tak dobrze, że kupił sobie motocykl. [50](https://hellmuth-scheunemann.de) Potem przez ponad ćwierć wieku uczył plastyki w gimnazjum w Bielefeld. Zmarł w 1998 roku. [50](https://hellmuth-scheunemann.de)
 
-### „Do rodziny”
+### Szewc w polskim wywiadzie
 
 Gerard Wojciechowski, młody szewc z Konarzyn, zbierał w 1939 roku dla polskiego wywiadu wiadomości o niemieckim wojsku. Jeździł rowerem. Niemcom mówił, że jedzie do krewnych w Dąbrowie, Przechlewie i Człuchowie. To była prawda, mieszkali tam. Na próbę kazano mu policzyć okna w starostwie w Człuchowie. [52](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf)
 
 28 czerwca 1939 roku aresztowano go na granicy. Śledczy pytali krewnych, a oni potwierdzili jego słowa. W grudniu sąd go uniewinnił. Mimo to trafił do obozów w Sachsenhausen i Dachau. Przeżył. [52](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf)
 
-### Luty 1945
+### Koniec wojny
 
 Jak wieś przeżyła wojnę i kto z niej uciekł, nie wiemy. Nie znaleźliśmy żadnego świadka. Przechlewo zajęła 28 lutego 1945 roku [radziecka 70. Armia](https://adamzorib.github.io/przechlewo/#wojna). Dąbrowa leży trzy kilometry dalej, ale na liście zajętych miejscowości jej nie ma. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -364,15 +368,17 @@ W sierpniu 1969 roku siatkarki z Dąbrowy reprezentowały całe województwo 
 
 W lutym 1970 roku zbliżała się setna rocznica urodzin Lenina. Załoga pegeeru obiecała z tej okazji sześć ton żywca i czterdzieści ton pszenicy ponad plan. Do tego 260 słupków do grodzenia ogródków przy domach. Każda kobieta z koła gospodyń miała przepracować w polu co najmniej sześćset godzin. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70228) Czy obietnic dotrzymano, gazeta nie napisała.
 
-We wrześniu tego roku w pegeerze odbyły się dożynki całego powiatu. Przyjechał wiceminister. Był korowód z wieńcami i zabawa. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70597)
+### Dożynki całego powiatu
 
-### Stodoła
+We wrześniu 1970 roku w pegeerze odbyły się dożynki całego powiatu. Przyjechał wiceminister. Był korowód z wieńcami i zabawa. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70597)
+
+### Pożar stodoły
 
 8 stycznia 1971 roku po północy spłonęła wielka stodoła pegeeru. Przepadły maszyny, siedem ton owsa i słoma z dwudziestu hektarów. Gasiły ją cztery sekcje straży. Straty liczono na pół miliona złotych. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70707)
 
 Dwa miesiące później pegeer szukał trzech rodzin do pracy. Zachęcał, że szkoła, przystanek i sklepy są na miejscu. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70783)
 
-### „Taki mały pomnik”
+### Sołtys Kozowski
 
 Ignacy Kozowski był rolnikiem i sołtysem. „Ja start miałem paskudny, dziurawa buda tylko, ani światła, ani wody, nic”, opowiadał w 1985 roku. „Bo dobry rolnik jest trochę jak lekarz, wie, co gdzie dać, na jaki czas”. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3367)
 
@@ -388,7 +394,7 @@ W marcu 1986 roku gazeta opisała lekcję w szkole w Dąbrowie. Na podwórku
 
 ### Cztery duże garnki
 
-Ten sam dziennikarz zajrzał do Kozowskich. Kobiety odbierały tam kurczęta i kaczęta. Pytały, gdzie można kupić pralkę. Nie automat, tylko zwyczajną „Franię”. W telewizji słyszały, że wszystkiego produkuje się coraz więcej. W sklepach tego nie było. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3589)
+W marcu 1986 roku dziennikarz zajrzał też do sołtysa Kozowskiego. Kobiety odbierały tam kurczęta i kaczęta. Pytały, gdzie można kupić pralkę. Nie automat, tylko zwyczajną „Franię”. W telewizji słyszały, że wszystkiego produkuje się coraz więcej. W sklepach tego nie było. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3589)
 
 Eugenia Kozowska, przewodnicząca koła gospodyń, martwiła się o nową świetlicę. Brakowało dużych garnków. „Jeden na bigos, drugi na rosół, trzeci na ziemniaki, potem na makaron...” [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3589)
 
@@ -402,7 +408,7 @@ W kwietniu 1986 roku gazeta podała wyniki konkursu „Sołectwo – Mistrz Go
 
 Wieś zmalała, a koło gospodyń przestało działać. Została świetlica. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
 
-### Ziemia razem z budynkami
+### Spór o nowe chlewnie
 
 Po państwowym gospodarstwie w Dąbrowie zostały ziemia i budynki. Okoliczni rolnicy chcieli wydzierżawić samą ziemię, ale państwowa agencja się nie zgodziła. Według gazety całość wydzierżawiła duńska firma Poldanor. W kwietniu 2000 roku gazeta pisała, że firma chce postawić w Dąbrowie nowe chlewnie, a gmina Przechlewo stawia warunki. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59852) Racje obu stron opisuje [kronika Żychc](https://adamzorib.github.io/zychce/#ferma2001).
 
@@ -418,9 +424,9 @@ W 2007 roku o szkołach gminy ukazała się książka Mścisława Wikaryjczak
 
 Dwa tygodnie później ta sama gazeta pisała o gminnych dożynkach. „Mieszkańcy Dąbrowy zadziwili” wszystkich swoim wieńcem. W zawodach wsi zajęli drugie miejsce, dwa i pół punktu za [Pawłówkiem](https://adamzorib.github.io/pawlowko/). [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633)
 
-### Taczki z żużlem
+### Świetlica
 
-Świetlicę otwarto w 1986 roku. Budowała ją cała wieś. Maria Matuszczak, sołtyska od grudnia 2005 roku, pamiętała, jak woziła taczkami żużel. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631) Wiosną gazeta zapowiadała otwarcie na maj. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3589)
+Świetlicę otwarto w 1986 roku. Budowała ją cała wieś. Maria Matuszczak, sołtyska od grudnia 2005 roku, pamiętała, jak woziła taczkami żużel. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631) Wiosną 1986 roku gazeta zapowiadała otwarcie na maj. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3589)
 
 Po dwudziestu latach dach przeciekał, a sufit zjadał grzyb. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631) Jesienią 2006 roku dach był już naprawiony. Ponad połowę pieniędzy dała Unia Europejska. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638)
 
@@ -428,7 +434,7 @@ Po dwudziestu latach dach przeciekał, a sufit zjadał grzyb. [69](https://bibl
 
 W 2006 roku trwał remont pałacu, a gazeta nazwała go najcenniejszym zabytkiem wsi. Miał nową właścicielkę. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631) Kiedy go zbudowano i jak dziś wygląda w środku, nie wiemy.
 
-### Kwiaty dla pani prezes
+### Sołtys Płaszczycy i autobus
 
 Płaszczyca leży niedaleko Dąbrowy. To tam w 1922 roku ranny Scheunemann leżał na stole do bilardu. [48](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) Po wojnie wieś żyła z państwowego gospodarstwa. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81636) W 1970 roku pracowały w nim 82 osoby. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70647)
 
@@ -440,7 +446,7 @@ Po zamknięciu szkoły jej budynek miał iść na sprzedaż. Mieszkańcy poszli 
 
 W styczniu 2007 roku zbierano w Dąbrowie pieniądze dla Wielkiej Orkiestry. Na licytacji „największe wzięcie” miał „metr połupanej brzozy wprost do kominka”. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82036)
 
-### Ulewa na bieżni
+### Biegaczka z Dąbrowy
 
 W czerwcu 2007 roku gazeta napisała o uczennicy z Dąbrowy. Trzeci raz z rzędu wygrała w Warszawie ogólnopolski finał „Czwartków Lekkoatletycznych” w biegu na 600 metrów. Tuż przed jej biegiem zaczęło „lać jak z cebra” i woda zalewała pierwszy tor. Uzyskała czas 1:43,23. W nagrodę trzeci raz miała pojechać do Paryża. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82060)
 
@@ -490,8 +496,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **28 VII 1871** — W Damerau rodzi się Leo Scheunemann, syn dziedzica. [33](https://archive.org/details/kpbc.umk.pl.579_konitz_konigliches_1892_210164)
 
-**III 1878** — Masło z Damerau na wystawie w Elblągu. [90](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81665496/page/n0)
-
 **1887** — 112 uczniów i jeden nauczyciel. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
 
 **lato 1887** — Napad na gospodarza Selkego. [30](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_155_152608)
@@ -504,8 +508,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1896** — Gazeta drukuje skargę związku rolników: do kolei jest za daleko. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_164_257727/page/n0)
 
-**10 VI 1897** — Nagrody za konie w Człuchowie. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507/page/n1)
-
 **24 XI 1897** — Scheunemann w zarządzie nowej spółdzielni. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_278_264819/page/n2)
 
 **27 VII 1899** — Grad jak kurze jaja. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_178_259423)
@@ -516,9 +518,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1900** — Wdowa Tonn sprzedaje młyn i tartak. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_233_260911/page/n6)
 
-**XII 1902** — Wichura rozpędza wiatrak Weilanda. Młyn płonie. [123](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_305_164294/page/n4)
+**XI 1900** — Wieś ma już dwie posady nauczycieli. [98](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
-**V 1909** — Hackbarthowie pozywają nieobecnych Stachów. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZGO42SDB4YRPVP2GUYTU5GQXUT65JDP7?issuepage=15)
+**XII 1902** — Wichura rozpędza wiatrak Weilanda. Młyn płonie. [123](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_305_164294/page/n4)
 
 **I 1910** — Scheunemann prowadzi w Człuchowie zebranie o prądzie. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_014_165039/page/n1)
 
@@ -526,13 +528,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **20 VII 1912** — Wojsko kupuje konie. [45](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_071_166556)
 
-**X 1918** — Gazeta: z dworu skradziono dwa konie z wozem. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HVLSSL6FXFN4X5ZJFNY5GJTCJ2B36KWY?issuepage=3)
-
-**II 1919** — Scheunemann szuka rachmistrza. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6M7TTFHVU3GD2SJGYJHLZQXDXYLIJL2V?issuepage=4)
-
 **1920** — Strajk robotników z majątku. [53](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
-
-**8 IV 1920** — Umiera Pauline Lewinsky. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/33PZ6UPGDNP5WVCTLICR7L5CP573KE72?issuepage=10)
 
 **4 XII 1922** — Wypadek na polowaniu. Hans Scheunemann umiera cztery dni później. [48](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
@@ -541,6 +537,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 1936** — Gazeta pisze o dawnym grobie. [55](https://polona.pl/preview/9d949249-4ef0-4764-8c08-8b9921a6ddaa)
 
 **28 VI 1939** — Aresztowanie Gerarda Wojciechowskiego. [52](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf)
+
+**28 II 1945** — Wojska radzieckie zajmują pobliskie Przechlewo. Daty dla Dąbrowy nie znamy. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **22 VIII 1947** — Nowa nazwa w „Monitorze Polskim”. [58](https://polona.pl/preview/84751971-6f89-407c-bcaa-f063a4088a6d)
 
@@ -558,8 +556,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 1986** — Dziennikarz w szkole. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3589)
 
-**2 IV 1986** — Gazeta podaje, że Dąbrowa była druga w konkursie gminy. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3597)
-
 **1986** — Otwarcie świetlicy. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
 
 **1991** — Ostatni pociąg osobowy. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045)
@@ -569,12 +565,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 2001** — Gazeta wymienia Dąbrowę wśród wsi, w których szkoły już zamknięto. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
 
 **IX 2006** — Wieniec z Dąbrowy na dożynkach gminy. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633)
-
-**X 2006** — Sołtys Płaszczycy opowiada, jak obronił autobus. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81636)
-
-**I 2007** — Orkiestra i metr brzozy. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82036)
-
-**VI 2007** — Gazeta pisze o trzecim zwycięstwie biegaczki z Dąbrowy. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82060)
 
 ## Liczby, nazwy, osoby
 
