@@ -174,6 +174,8 @@ W czerwcu tego roku tłum napadł na [sklep żydowskiego kupca w Konarzynach](
 
 W grudniu 1906 roku Scheunemann z Dąbrowy mówił w Gdańsku, na obradach izby rolniczej, o „kwestii robotniczej”. Gazeta nie podała, co powiedział. O drugim mówcy zapisała, że „nie wniósł nowych myśli”. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592521/page/n0)
 
+W styczniu 1910 roku Scheunemann z Dąbrowy poprowadził w [Człuchowie](https://adamzorib.github.io/czluchow/) zebranie, na którym chciano założyć spółdzielnię elektryczną. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_014_165039/page/n1) O dalszych planach elektrowni opowiada [kronika Człuchowa](https://adamzorib.github.io/czluchow/#prad1912).
+
 ### Stopione monety
 
 Na Wielkanoc 1912 roku w domach przy dworze wybuchł pożar. Ktoś pewnie nieostrożnie obszedł się z węglami z pieca chlebowego. Spłonęły trzy domy i obory. Sześć rodzin zostało bez dachu. Dzieci wyniesiono w ostatniej chwili. Zginęły trzy sztuki bydła i trzy świnie. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_084_166569/page/n5)
@@ -393,6 +395,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **11 VIII 1899** — Trasa kolei przez Dąbrowę odpada. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8)
 
 **6 III 1900** — Wesele Berthy Lewinski. [40](https://www.digitale-sammlungen.de/de/view/bsb12070606?page=780)
+
+**I 1910** — Scheunemann prowadzi w Człuchowie zebranie o prądzie. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_014_165039/page/n1)
 
 **IV 1912** — Pożar trzech domów przy dworze. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_084_166569/page/n5)
 
@@ -899,6 +903,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 96. [Deutsche Rundschau in Polen (Bydgoszcz), 16 XII 1922](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74333993/page/n2) · DE  
    Człuchów, 12 grudnia: tragiczna śmierć Scheunemanna z Damerau po polowaniu w Płaszczycy. — Odczyt ze skanu · XII 2026
+
+97. [„Die Presse”, Toruń, nr 14, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_014_165039/page/n1) · DE  
+   Wiadomość z Człuchowa z 12 stycznia: zebranie w sprawie spółdzielni elektrycznej — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
