@@ -12,13 +12,15 @@ W średniowieczu wieś nazywała się Dachsdamerow. Po niemiecku „Dachs” to
 
 ### Jezioro bez brzegu
 
-4 października 1326 roku Krzyżacy w Malborku spisali granice dóbr Mirosława, pana [Sąpolna](https://adamzorib.github.io/sapolno/#miroslaw) i [Konarzyn](https://adamzorib.github.io/konarzyny/#przywilej). Granica szła nad jezioro Rybno. Jezioro należało do Dacha. Brzeg należał do Mirosława. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+31 października 1326 roku Krzyżacy w Malborku spisali granice dóbr Mirosława, pana [Sąpolna](https://adamzorib.github.io/sapolno/#miroslaw) i [Konarzyn](https://adamzorib.github.io/konarzyny/#przywilej). Granica szła nad jezioro Rybno. Jezioro należało do Dacha. Brzeg należał do Mirosława. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Na końcu dokumentu wymieniono świadków. Jest wśród nich „Dach Dobrouum”. Ksiądz Paweł Panske, który wydał te dokumenty w 1921 roku, uznał, że to ten sam człowiek i że był panem Dąbrowy. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Imię Dach to według niego skrót. Od jakiego imienia, nie wiedział. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Siedmiu panów i jeden młyn
 
 9 maja 1373 roku w Człuchowie wielki mistrz Winrich von Kniprode wydał przywilej dla wsi. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To jej najstarszy zachowany dokument. Był podobno starszy, z 1343 roku, ale zaginął. Znamy go tylko z krótkiej wzmianki. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-97)
 
 Wieś miała wtedy siedmiu właścicieli. Jakub dostał dwie trzecie i młyn. Drugiego nie wolno było tu postawić. Szósta część z tych dwóch trzecich należała do jego brata Loebischa, ale w młynie Loebisch nie miał nic. Zapisano to wyraźnie. Ostatnią trzecią część wzięło pięciu innych: Mykusch z bratem Tomaszem i Wenczke z braćmi Jakubem i Tomaszem. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Przy imieniu Wenczke stoi słowo „voyt”. Wydawca dokumentu uważał, że to wójt, czyli sołtys. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Inny badacz czytał to jako imię Wojtek. [10](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
@@ -32,7 +34,9 @@ Brzegi jeziora Rybno należały już wtedy do wsi. Dokument mówi, że jezioro l
 
 ### Dzieci brata
 
-Półtora roku później wielki mistrz znów był w Człuchowie. Jakub i dzieci jego brata dostali razem 26 łanów z jeziorem w Dźwierznie, dziś w gminie [Koczała](https://adamzorib.github.io/koczala/). Dwa łany były tylko dla Jakuba. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Wydawca dokumentu uważał te dzieci za nieletnie. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Ich ojcem był może Loebisch. Pewnie już nie żył, ale dokument tego nie mówi.
+Półtora roku później wielki mistrz znów był w Człuchowie. Jakub i dzieci jego brata dostali razem 26 łanów z jeziorem w Dźwierznie, dziś w gminie [Koczała](https://adamzorib.github.io/koczala/). Dwa łany były tylko dla Jakuba. Zakon zatrzymał tam swoje barcie, czyli dziuple z dzikimi pszczołami, ale obiecał, że jego bartnicy nie zrobią nowych. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Wydawca dokumentu uważał te dzieci za nieletnie. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Ich ojcem był może Loebisch. Pewnie już nie żył, ale dokument tego nie mówi.
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-103)
 
 ### Starosta na dnie wieży
 
@@ -274,7 +278,7 @@ Kilku rodzinom spaliły się oszczędności. Banknoty przepadły. Monety znalezi
 
 ### Konie dla wojska
 
-20 lipca 1912 roku wojsko przyjeżdżało do Damerau kupować młode konie. Gazeta podała godzinę co do minuty: 11.45. [45](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_071_166556)
+Na 20 lipca 1912 roku wojsko zapowiedziało w Damerau kupno młodych koni. Gazeta już w marcu podała godzinę co do minuty: 11.45. [45](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_071_166556)
 
 ### Pierwsza wojna
 
@@ -472,7 +476,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **16 I 1323** — Dacho z Dąbrówki jest świadkiem w Człuchowie. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**4 X 1326** — Jezioro Dacha w opisie granicy. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+**31 X 1326** — Jezioro Dacha w opisie granicy. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **1343** — Zaginiony dokument, znany tylko ze wzmianki. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -486,7 +490,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1653** — Wsią włada Anna Garczyńska. [10](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
-**1741** — Wąglikowski, a po nim Prądzyński. [10](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+**1741** — Właścicielem jest Jakub Wąglikowski, a zaraz po nim Wojciech Prądzyński. [10](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 **24 I 1827** — Bank ogłasza podział dóbr na działki. [15](https://www.digitale-sammlungen.de/de/view/bsb10694659?page=59)
 
@@ -530,7 +534,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IV 1912** — Pożar trzech domów przy dworze. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_084_166569/page/n5)
 
-**20 VII 1912** — Wojsko kupuje konie. [45](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_071_166556)
+**20 VII 1912** — Wojsko ma kupować konie. [45](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_071_166556)
 
 **1920** — Strajk robotników z majątku. [53](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
 
@@ -754,10 +758,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Nr 1, s. 1 (obraz 23): Człuchów, 16 I 1323, dokument na 10 łanów we wsi Mankau. Wśród świadków „Dachone de Damprofka”. Indeks (obraz 249) uznaje go za tego samego Dacha. — Odczyt ze skanu · XII 2026
 
 2. [P. Panske, Handfesten der Komturei Schlochau, Gdańsk 1921](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
-   Nr 4, s. 4–6 (obrazy 26–28): Malbork, 4 X 1326. Granica Sąpolna biegnie wzdłuż jeziora „Rybno Dachonis”; brzeg należy do Mirosława. Wśród świadków „Dach Dobrouum”. Obok punkt „area ville Vnizlay”. — Odczyt ze skanu · XII 2026
+   Nr 4, s. 4–6 (obrazy 26–28): Malbork, dzień św. Kwintyna męczennika, 31 X 1326 (w nagłówku wydania 4 X). Granica Sąpolna biegnie wzdłuż jeziora „Rybno Dachonis”; brzeg należy do Mirosława. Wśród świadków „Dach Dobrouum”. Obok punkt „area ville Vnizlay”. — Odczyt ze skanu · XII 2026
 
 3. [P. Panske, Handfesten der Komturei Schlochau, Gdańsk 1921](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
-   Nr 14, s. 23–24 (obrazy 45–46): Panske o wzmiance Benwitza o przywileju „Polnisch Damerau” z 1343 roku i o Dachu, właścicielu Dąbrowy. Sam dokument się nie zachował. — Odczyt ze skanu · XII 2026
+   Nr 14, s. 24 (obraz 46): Panske o wzmiance Benwitza o przywileju „Polnisch Damerau” z 1343 roku i o Dachu, właścicielu Dąbrowy. Sam dokument się nie zachował. — Odczyt ze skanu · XII 2026
 
 4. [P. Panske, Handfesten der Komturei Schlochau, Gdańsk 1921](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
    Nr 97, s. 112–113 (obrazy 134–135): Człuchów, 9 V 1373. Winrich von Kniprode nadaje „Dachsdamerow” Jakubowi i współwłaścicielom na prawie chełmińskim. Młyn, służba, daniny, granice. — Odczyt ze skanu · XII 2026
@@ -1136,4 +1140,4 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 25 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Część gazet czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Do dwóch ważnych artykułów o wsi jeszcze nie dotarliśmy: E. Kloskowskiego z 1975 roku i H. B. Scheunemanna o jego rodzinnym majątku.
+**O opracowaniu** · Wydanie pierwsze, 25 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Część gazet czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Do dwóch ważnych artykułów o wsi jeszcze nie dotarliśmy: E. Kloskowskiego z 1975 roku i H. B. Scheunemanna o jego rodzinnym majątku.**Jak zacytować** · A. Birosz, Kronika Dąbrowy Człuchowskiej, w: Ziemia Czarne, https://adamzorib.github.io/dabrowa/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
