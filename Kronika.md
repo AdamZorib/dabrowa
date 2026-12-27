@@ -148,6 +148,10 @@ Wiadomość z powiatu człuchowskiego w toruńskiej gazecie. Dwa kawałki, bo 
 
 Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 30 sierpnia był nad Gliną, którą widać na zdjęciu na górze tej strony, i nad sąsiednim jeziorem Lino. W Glinie było mnóstwo moczarki, która przywędrowała z Ameryki. W Linie kwitła brzeżyca, a na dnie, w płytkiej wodzie, siedział poryblin. Obie rośliny lubią bardzo czystą wodę. Nazajutrz profesor obejrzał jeziora na północ od Dąbrowy. [88](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102)
 
+### Na buraki do Saksonii
+
+Wiosną część ludzi wyjeżdżała na kilka miesięcy do Saksonii i okolic, do pracy przy burakach cukrowych. Po polsku mówiono, że jadą „na saksy”. Według książki z 1890 roku z gminy Dąbrowa jeździły 33 osoby na 348 mieszkańców, czyli prawie co dziesiąta. Dwór liczono osobno. [128](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Jak wyglądała podróż i praca, opisuje [Kronika Krzemieniewa](https://adamzorib.github.io/krzemieniewo/#saksy).
+
 ### Meteor
 
 7 kwietnia 1892 roku po niebie przeleciał jasny meteor. Widziano go w Berlinie i pod Pragą. Astronomowie zapisali też obserwatora z Damerau. Nazywał się Scheunemann. [35](https://www.digitale-sammlungen.de/de/view/bsb11554992?page=66) Powiatu nie podali, ale nazwisko wskazuje na tutejszy dwór.
@@ -1126,6 +1130,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 127. [„Głos Koszaliński”, nr 337 (5730), 4 XII 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70647) · PL  
    S. 5: gospodarstwo państwowe w Płaszczycy. — Tekst rozpoznany maszynowo · XII 2026
+
+128. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   S. 263, tabela XVI, powiat człuchowski: gmina Dammerau, 348 mieszkańców, 33 wyjeżdżających, 9,7 procent. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
