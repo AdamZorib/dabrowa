@@ -583,7 +583,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1867 | 501 | 341 osób we wsi, 160 we dworze. [25](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
-| 1871 | 509 | 286 katolików, 213 ewangelików, 10 osób wyznania żydowskiego. [25](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1871 | 509 | 56 domów: 42 we wsi i 14 przy dworze. 286 katolików, 213 ewangelików, 10 osób wyznania żydowskiego. [25](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 533 | 380 katolików, 146 ewangelików, 7 osób wyznania żydowskiego. [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
 | 1895 | 474 | 350 katolików, 119 ewangelików, 5 osób wyznania żydowskiego. [36](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 518 | 361 katolików, 154 ewangelików, 3 osoby wyznania żydowskiego. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
