@@ -130,6 +130,8 @@ Johann Tyborski urodził się w 1857 roku w Konarzynkach. Miał 27 lat, gdy o
 
 Trzy ich córki zostały zakonnicami. Wnuk wyjechał na misje do Afryki Południowej. Drewniany krzyż Johanna Tyborskiego stoi do dziś na cmentarzu w Dąbrowie. [51](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-7-2022.pdf)
 
+Właściciele majątku mieli osobny cmentarz. Był ewangelicki, z początku XX wieku. Według atlasu stały tam w 1992 roku cztery nagrobki, trzy z datami: 1922, 1925 i 1934. Te same daty opisano jeszcze w 2021 roku. [74](https://poewangelicku.pl/przewodnik/dziedzictwo/dabrowa-czluchowska-cmentarz.html)
+
 ### 112 uczniów i jeden nauczyciel
 
 W 1887 roku w szkole była jedna klasa i jeden nauczyciel. August Radtke miał 33 lata i 112 uczniów. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) Dwadzieścia lat wcześniej spis szkół katolickich podawał w Dąbrowie 66 dzieci. [11](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) W 1887 roku szkoła była nadal katolicka. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) W lipcu 1894 roku posada w Dąbrowie była wolna. Gazeta zaznaczyła, że nauczyciel będzie tam sam. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_166_247414/page/n4) W wykazie z listopada 1900 roku wieś ma już dwie posady nauczycieli, a przy nazwie wpisano oba wyznania. [98](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
