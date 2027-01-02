@@ -108,7 +108,7 @@ Bernhard Scheunemann przyszedł spod Słupska. [32](https://www.digitale-sammlun
 
 Trzej synowie dziedzica zdali maturę w Chojnicach. Johannes w 1884 roku chciał zostać leśnikiem, ale dwa lata później był rolnikiem. Walter, urodzony w Dąbrowie 12 stycznia 1873 roku, wybrał w 1891 roku medycynę. Leo pół roku później wybrał wojsko. Ojciec nie dożył żadnej z tych matur. [84](https://archive.org/details/kpbc.umk.pl.572_konitz_konigliches_1884_210153/page/n47) [85](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n47) [86](https://archive.org/details/kpbc.umk.pl.578_konitz_konigliches_1891_001_217378/page/n37) [87](https://archive.org/details/kpbc.umk.pl.579_konitz_konigliches_1892_210164/page/n29)
 
-Dwór miał własną krochmalnię. [37](https://www.digitale-sammlungen.de/de/view/bsb11815715?page=374) W 1903 roku właścicielką była wdowa Scheunemann. Miała 785 hektarów, 44 konie, 138 sztuk bydła i 473 owce. [42](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up)
+Dwór miał własną krochmalnię. [37](https://www.digitale-sammlungen.de/de/view/bsb11815715?page=374) W 1903 roku właścicielką była wdowa Scheunemann. Miała 785 hektarów, 44 konie, 138 sztuk bydła, 473 owce i 66 świń. [42](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up)
 
 ### Kto mieszkał we dworze
 
